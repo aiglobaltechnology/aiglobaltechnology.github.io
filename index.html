@@ -275,6 +275,9 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
   .tools::-webkit-scrollbar{display:none}
   .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
   .hbar .bookbtn{align-self:center;margin:2px 0}
+  /* header collapse on scroll down: title only, full header returns on scroll up (2026-12-01) */
+  header.collapsed .tools,header.collapsed .bookbtn,header.collapsed .sitesearch{display:none}
+  header.collapsed .hbar{padding-top:10px;padding-bottom:10px}
   .tool-dl{flex-wrap:wrap;row-gap:8px}
   .tool-dl .tt{flex:1 1 calc(100% - 54px)}
   .tool-dl .dl{flex:1 1 auto;margin:0;text-align:center}
@@ -832,6 +835,25 @@ window.addEventListener('pointerup',function(){dragOn=false;});
     var t = ev.target.closest ? ev.target.closest('.fi, .btn, .gate, .stat, a') : null;
     if (t) { t.classList.add('lg-press'); setTimeout(function(){ t.classList.remove('lg-press'); }, 260); }
   }, {passive: true});
+})();
+</script>
+
+
+<script>
+// mobile header collapse: scroll down -> title only, scroll up / back to top -> full header (2026-12-01)
+(function(){
+  var header = document.querySelector('header');
+  if(!header) return;
+  var lastY = window.scrollY || 0;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if(y <= 60){ header.classList.remove('collapsed'); }
+    else if(y > lastY + 4){ header.classList.add('collapsed'); }
+    else if(y < lastY - 4){ header.classList.remove('collapsed'); }
+    lastY = y;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
 })();
 </script>
 
