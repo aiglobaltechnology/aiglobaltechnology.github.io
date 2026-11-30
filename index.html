@@ -56,6 +56,7 @@ header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rg
 .logo em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .bookbtn{background:var(--grad);color:#03222e;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 8px 22px rgba(56,225,255,.3)}
 .navlink{color:var(--cyan);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.tools{display:flex;gap:12px;align-items:center}
 .sitesearch{position:relative;max-width:720px;margin:0 auto;padding:0 16px 11px}
 .sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
 .sitesearch input:focus{border-color:#38e1ff}
@@ -267,6 +268,13 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
 /* mobile: compact tool boxes + see-more curriculum (2026-11-27) */
 .more-toggle,.more-btn{display:none}
 @media (max-width:559px){
+  /* mobile header: title alone on top, tools in one line, Book a Service centred on its own row (2026-12-01) */
+  .hbar{flex-direction:column;align-items:stretch;gap:10px;padding-top:14px}
+  .hbar .logo{align-self:flex-start}
+  .tools{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}
+  .tools::-webkit-scrollbar{display:none}
+  .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
+  .hbar .bookbtn{align-self:center;margin:2px 0}
   .tool-dl{flex-wrap:wrap;row-gap:8px}
   .tool-dl .tt{flex:1 1 calc(100% - 54px)}
   .tool-dl .dl{flex:1 1 auto;margin:0;text-align:center}
@@ -290,10 +298,12 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
 <header>
   <div class="hbar">
     <div class="logo"><span class="dot">Ai</span><span>Ai <em>Global Technology</em></span></div>
-    <a class="navlink" href="phones.html">📱 Phones</a>
-    <a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a>
-    <a class="navlink" href="monetize.html">📈 Monetize</a>
-    <a class="navlink" href="help.html">🆘 အကူအညီ</a>
+    <nav class="tools">
+      <a class="navlink" href="phones.html">📱 Phones</a>
+      <a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a>
+      <a class="navlink" href="monetize.html">📈 Monetize</a>
+      <a class="navlink" href="help.html">🆘 အကူအညီ</a>
+    </nav>
     <a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a>
   </div>
   <div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>

@@ -16,6 +16,25 @@ a{color:#38e1ff;text-decoration:none}
 .logo .dot{display:inline-flex;background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;border-radius:9px;padding:2px 8px;margin-right:8px}
 .bookbtn{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;font-weight:700;padding:9px 16px;border-radius:999px;font-size:14px}
 .navlink{color:#38e1ff;font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid rgba(56,225,255,.35);white-space:nowrap}
+.tools{display:flex;gap:12px;align-items:center}
+@media (max-width:559px){
+  .hbar{flex-direction:column;align-items:stretch;gap:10px;padding-top:14px}
+  .hbar .logo{align-self:flex-start}
+  .tools{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}
+  .tools::-webkit-scrollbar{display:none}
+  .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
+  .hbar .bookbtn{align-self:center;margin:2px 0}
+}
+.sitesearch{position:relative;max-width:860px;margin:0 auto;padding:0 20px 12px}
+.sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
+.sitesearch input:focus{border-color:#38e1ff}
+.sitesearch input::placeholder{color:#8fa5c4}
+.search-results{position:absolute;left:20px;right:20px;top:calc(100% - 2px);background:#0a1428;border:1px solid rgba(56,225,255,.35);border-radius:14px;overflow:hidden;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.search-results a{display:block;padding:11px 16px;color:#eef4fb;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+.search-results a:last-child{border-bottom:none}
+.search-results a b{display:block;font-size:15px}
+.search-results a small{color:#9db4cc;font-size:13px}
+.search-results a:hover,.search-results a:focus{background:rgba(56,225,255,.12)}
 .wrap{max-width:860px;margin:0 auto;padding:10px 20px 60px}
 .eyebrow{color:#ffcf5c;font-weight:700;letter-spacing:2px;font-size:12.5px;margin:22px 0 6px}
 h1{font-family:Poppins,"Noto Sans Myanmar",sans-serif;font-size:30px;line-height:1.35;margin-bottom:10px}
@@ -36,7 +55,8 @@ li{margin-bottom:6px}
 </style>
 </head>
 <body>
-<div class="hbar"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
+<div class="hbar"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><nav class="tools"><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a></nav><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
+<div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
 <div class="wrap">
 <a class="backlink" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ဆောင်းပါးများ</a>
 
@@ -80,7 +100,7 @@ li{margin-bottom:6px}
 </div>
 
 <a class="backbtn" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ပြန်ရန်</a>
-<div class="foot">© Ai Global Technology · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
+<div class="foot">© Ai Global Technology · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
 </div>
 
 <style>
@@ -148,5 +168,6 @@ window.addEventListener('pointerup',function(){dragOn=false;});
 })();
 </script>
 
+<script src="search-index.js" defer></script>
 </body>
 </html>
