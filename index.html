@@ -280,9 +280,9 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
   .tools{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}
   .tools::-webkit-scrollbar{display:none}
   .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
-  .hbar .bookbtn{align-self:center;margin:2px 0}
+  .hbar .bookbtn{display:none}
   /* header collapse on scroll down: title only, full header returns on scroll up (2026-12-01) */
-  header.collapsed .tools,header.collapsed .bookbtn,header.collapsed .sitesearch{display:none}
+  header.collapsed .tools{display:none}
   header.collapsed .hbar{padding-top:10px;padding-bottom:10px}
   .tool-dl{flex-wrap:wrap;row-gap:8px}
   .tool-dl .tt{flex:1 1 calc(100% - 54px)}
@@ -318,7 +318,6 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
     </nav>
     <a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a>
   </div>
-  <div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
 </header>
 
 <div class="wrap">
