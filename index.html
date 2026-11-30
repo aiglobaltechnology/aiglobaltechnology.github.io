@@ -261,6 +261,11 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
 .tool small{color:var(--mut);font-size:12px;line-height:1.4;display:block}
 .tool .go{color:var(--cyan);font-size:22px;font-weight:700;flex:0 0 auto}
 .tool .dl{margin-top:0;margin-right:6px;padding:8px 12px;font-size:12.5px}
+.gate-grid.t3{grid-template-columns:repeat(3,1fr)}
+.tool-compact{padding:9px 12px}
+.tool-compact .ic-tile{width:36px;height:36px;flex-basis:36px;border-radius:11px}
+.tool-compact .ic-tile svg{width:19px;height:19px}
+.tool-compact b{font-size:14px}
 /* work gallery */
 .work-grid{display:grid;gap:12px}
 @media (min-width:560px){.work-grid{grid-template-columns:1fr 1fr 1fr}}
@@ -389,24 +394,23 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
     <div class="sub">အခမဲ့ သုံးလို့ရတဲ့ AI tool တွေ — တစ်ခုခု နှိပ်ပြီး တန်း သုံးနိုင်တယ်။</div>
     <div class="tool-list">
       <div class="aitool-label">Ai Free Tool</div>
-      <a class="tool" href="https://labs.google/fx/tools/flow">
-        <span class="ic-tile t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="15" height="14" rx="3"/><path d="M17.5 10.2 21.5 7.6v8.8l-4-2.6"/></svg></span>
-        <div class="tt"><b>Google Flow</b><small>AI Video ထုတ်ရန် — Veo model · နေ့စဉ် Free credits ရ</small></div>
-        <span class="go">›</span>
-      </a>
-      <a class="tool" href="https://leonardo.ai/">
-        <span class="ic-tile t-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 1 9-9c0 2-1.5 3-3 3h-2.2a2.3 2.3 0 0 0-1.8 3.6c.3.4.5.8.5 1.2 0 .7-.5 1.2-2.5 1.2Z"/><circle cx="7.5" cy="10.5" r="1.1" fill="currentColor"/><circle cx="12" cy="7.2" r="1.1" fill="currentColor"/><circle cx="16.8" cy="10.3" r="1.1" fill="currentColor"/></svg></span>
-        <div class="tt"><b>Leonardo AI</b><small>AI ပုံ ထုတ်ရန် — Free plan ရှိ</small></div>
-        <span class="go">›</span>
-      </a>
-      <a class="tool" href="https://higgsfield.ai/">
-        <span class="ic-tile t-gold"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg></span>
-        <div class="tt"><b>Higgsfield AI</b><small>AI Video + Character ထုတ်ရန် — Free plan ရှိ</small></div>
-        <span class="go">›</span>
-      </a>
-      <div class="tool tool-dl">
+      <div class="gate-grid t3">
+        <a class="gate" href="https://labs.google/fx/tools/flow">
+          <span class="ic-tile t-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="15" height="14" rx="3"/><path d="M17.5 10.2 21.5 7.6v8.8l-4-2.6"/></svg></span>
+          <b>Google Flow</b>
+        </a>
+        <a class="gate" href="https://leonardo.ai/">
+          <span class="ic-tile t-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 1 9-9c0 2-1.5 3-3 3h-2.2a2.3 2.3 0 0 0-1.8 3.6c.3.4.5.8.5 1.2 0 .7-.5 1.2-2.5 1.2Z"/><circle cx="7.5" cy="10.5" r="1.1" fill="currentColor"/><circle cx="12" cy="7.2" r="1.1" fill="currentColor"/><circle cx="16.8" cy="10.3" r="1.1" fill="currentColor"/></svg></span>
+          <b>Leonardo AI</b>
+        </a>
+        <a class="gate" href="https://higgsfield.ai/">
+          <span class="ic-tile t-gold"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg></span>
+          <b>Higgsfield AI</b>
+        </a>
+      </div>
+      <div class="tool tool-dl tool-compact">
         <span class="ic-tile t-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 21 12.5-12.5a2.1 2.1 0 0 0-3-3L3 18v3h3Z"/><path d="m14 6 3 3"/><path d="M5 3v3M3 5h3M19 2v3M17.5 3.5h3"/></svg></span>
-        <div class="tt"><b>YouTube Create</b><small>Google ရဲ့ အခမဲ့ Video Editor App — 16:9 Landscape + Auto Caption အသစ်</small></div>
+        <div class="tt"><b>YouTube Create</b></div>
         <a class="dl" href="https://apps.apple.com/sg/app/youtube-create-video-editor/id6476327393">📱 iPhone App</a>
         <a class="dl" href="https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.producer">🤖 Android App</a>
       </div>
