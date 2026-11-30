@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YPP Eligibility Checker — Ai Global Technology</title>
+<meta name="description" content="YouTube Partner Program (YPP) Eligibility စစ်ဆေးခြင်း — Subscriber 1,000 + Watch Hours 4,000 (သို့) Shorts Views 10M ပြည့်ပြီလား စစ်ကြည့်ပါ။">
+<link rel="canonical" href="https://aiglobaltechnology.github.io/ypp-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aiglobaltechnology.github.io/ypp-checker.html">
+<meta property="og:site_name" content="Ai Global Technology">
+<meta property="og:title" content="YPP Eligibility Checker — Ai Global Technology">
+<meta property="og:description" content="ကိုယ့် Channel YPP လျှောက်လို့ရပြီလား — Subs, Watch Hours နဲ့ Shorts Views ထည့်ပြီး စစ်ကြည့်ပါ။">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080f; --bg2:#0a0f1e;
+  --card:rgba(255,255,255,.04); --card2:rgba(255,255,255,.025);
+  --line:rgba(212,175,55,.22); --line2:rgba(148,197,255,.12);
+  --txt:#f2f5fc; --mut:#a7b4cf;
+  --gold:#d4af37; --gold2:#ffcf5c; --goldsoft:rgba(212,175,55,.14);
+  --red:#ff0033; --cyan:#38e1ff; --green:#3ddc84;
+  --gradgold:linear-gradient(92deg,#b8860b,#d4af37 35%,#ffcf5c 60%,#d4af37);
+  --grad:linear-gradient(92deg,#19b8dd,#38e1ff 55%,#8b7bff);
+  --r:26px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Noto Sans Myanmar",-apple-system,sans-serif;color:var(--txt);line-height:1.65;
+  background:
+    radial-gradient(700px 460px at 85% -80px, rgba(212,175,55,.16), transparent 62%),
+    radial-gradient(760px 540px at -12% 260px, rgba(56,225,255,.10), transparent 60%),
+    radial-gradient(600px 440px at 50% 118%, rgba(255,0,51,.06), transparent 60%),
+    var(--bg);
+  background-attachment:fixed;-webkit-text-size-adjust:100%}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,.logo{font-family:Poppins,"Noto Sans Myanmar",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 112px}
+/* gentle fade-up only — no continuous motion (dizzy-safe) */
+.fade{opacity:0;transform:translateY(10px);transition:opacity .9s ease,transform .9s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(5,8,15,.82);border-bottom:1px solid var(--line2)}
+.hbar{max-width:720px;margin:0 auto;padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitesearch{position:relative;max-width:720px;margin:0 auto;padding:0 16px 11px}
+.sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
+.sitesearch input:focus{border-color:#38e1ff}
+.sitesearch input::placeholder{color:#8fa5c4}
+.search-results{position:absolute;left:16px;right:16px;top:calc(100% - 2px);background:#0a1428;border:1px solid rgba(56,225,255,.35);border-radius:14px;overflow:hidden;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.search-results a{display:block;padding:11px 16px;color:#eef4fb;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+.search-results a:last-child{border-bottom:none}
+.search-results a b{display:block;font-size:15px}
+.search-results a small{color:#9db4cc;font-size:13px}
+.search-results a:hover,.search-results a:focus{background:rgba(56,225,255,.12)}
+.logo{font-weight:700;font-size:17px;letter-spacing:.3px;display:flex;align-items:center;gap:9px}
+.logo .dot{width:34px;height:34px;border-radius:11px;background:var(--gradgold);display:flex;align-items:center;justify-content:center;font-size:15px;color:#241a02;font-weight:800}
+.logo em{font-style:normal;background:var(--gradgold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bookbtn{background:var(--gradgold);color:#241a02;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 8px 24px rgba(212,175,55,.28)}
+.hero{padding:30px 0 6px;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:7px;margin-top:20px;padding:7px 14px;border-radius:999px;border:1px solid rgba(212,175,55,.45);background:rgba(212,175,55,.08);color:#ffe9a8;font-size:12px;font-weight:700;letter-spacing:2.2px}
+h1{font-size:32px;line-height:1.22;margin:14px 0 2px;font-weight:800;letter-spacing:.2px;text-shadow:0 0 20px rgba(255,207,92,.5),0 0 48px rgba(212,175,55,.28)}
+h1 .gold{background:var(--gradgold);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 8s linear infinite}
+@keyframes shimmer{0%{background-position:0% 0}100%{background-position:200% 0}}
+.lede{color:var(--mut);font-size:16px;margin-top:10px}
+.goldrule{width:64px;height:3px;border-radius:3px;background:var(--gradgold);margin:26px auto 0}
+section{margin-top:40px}
+.eyebrow{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:2.6px;margin-bottom:5px}
+h2{font-size:24px;font-weight:700;margin-bottom:4px;text-shadow:0 0 14px rgba(255,207,92,.35)}
+.sub{color:var(--mut);font-size:14.5px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:22px;margin-bottom:16px;backdrop-filter:blur(6px);box-shadow:0 16px 40px rgba(0,0,0,.32)}
+.card h3{font-size:19px;font-weight:700;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+ul.ticks{list-style:none;margin:12px 0 4px}
+ul.ticks li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15px;color:#dce8f8}
+ul.ticks li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(212,175,55,.16);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.warn{background:rgba(255,207,92,.07);border:1px solid rgba(212,175,55,.4);border-radius:var(--r);padding:20px 22px;margin-bottom:16px}
+.warn b{color:var(--gold2)}
+.warn p{color:#f3e3b3;font-size:15px}
+.cta{display:grid;gap:10px;margin:16px 0 4px}
+.btn{min-height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:16.5px;font-weight:700;padding:14px 18px;font-family:Poppins,Inter,sans-serif}
+.btn.primary{background:var(--gradgold);color:#241a02;box-shadow:0 12px 30px rgba(212,175,55,.32)}
+.btn.ghost{border:1.5px solid rgba(212,175,55,.5);color:var(--gold2);background:rgba(212,175,55,.05)}
+.foot{margin-top:44px;text-align:center;color:var(--mut);font-size:13.5px}
+.foot a{color:var(--gold2)}
+/* checker form */
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.field label small{display:block;font-weight:400;color:var(--mut);font-size:13.5px;margin-top:2px}
+.field input{width:100%;min-height:54px;border-radius:16px;border:1.5px solid var(--line2);background:rgba(255,255,255,.05);color:var(--txt);font-size:17px;font-family:Inter,"Noto Sans Myanmar",sans-serif;padding:12px 16px;outline:none}
+.field input:focus{border-color:var(--gold)}
+.field input::placeholder{color:#6b7a97}
+.result{border-radius:var(--r);padding:22px;margin-top:4px}
+.result.ok{background:rgba(61,220,132,.08);border:1.5px solid rgba(61,220,132,.55)}
+.result.no{background:rgba(255,207,92,.07);border:1.5px solid rgba(212,175,55,.45)}
+.result h3{font-size:20px;margin-bottom:6px}
+.result.ok h3{color:#7cf0ab}
+.result.no h3{color:var(--gold2)}
+.result p{color:#dce8f8;font-size:15px}
+.result .miss{margin-top:10px}
+.result .miss li{margin-bottom:6px}
+.prog{margin-top:18px}
+.prow{margin-bottom:14px}
+.prow .plabel{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;font-weight:600;margin-bottom:5px}
+.prow .plabel .pct{color:var(--mut);font-weight:500;white-space:nowrap}
+.pbar{height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.pbar .pfill{height:100%;border-radius:99px;background:var(--gradgold);width:0%;transition:width .8s ease}
+.pbar .pfill.done{background:linear-gradient(92deg,#1fae5f,#3ddc84)}
+.pnote{font-size:13.5px;color:var(--mut);margin-top:3px}
+.pnote b{color:var(--gold2)}
+.pnote .done{color:#7cf0ab}
+.paths{display:grid;gap:12px}
+@media (min-width:560px){.paths{grid-template-columns:1fr 1fr}}
+.path{border:1px solid var(--line2);border-radius:18px;padding:16px 18px;background:rgba(255,255,255,.02)}
+.path h3{font-size:16px;margin-bottom:4px}
+.path p{font-size:14.5px}
+.path .big{font-size:22px;font-weight:800;color:var(--gold2);font-family:Poppins,sans-serif}
+</style>
+</head>
+<body>
+<header>
+  <div class="hbar">
+    <a class="logo" href="index.html"><span class="dot">AI</span><span>Ai Global <em>Technology</em></span></a>
+    <a class="bookbtn" href="https://m.me/aiglobal.tec">Order a Service</a>
+  </div>
+  <div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
+</header>
+<div class="wrap">
+  <div class="hero fade">
+    <span class="kicker">✦ YPP ELIGIBILITY CHECKER</span>
+    <h1>YouTube <span class="gold">Monetization</span><br>လျှောက်လို့ရပြီလား?</h1>
+    <p class="lede">အကိုအမတို့ Channel က YouTube Partner Program (YPP) လျှောက်လို့ရပြီလား — အောက်က ဂဏန်းတွေ ထည့်ပြီး စစ်ကြည့်ပါ။ အခမဲ့ပါ၊ ဘာအချက်အလက်မှ စုဆောင်းမထားပါဘူး။</p>
+    <div class="goldrule"></div>
+  </div>
+
+  <section class="fade">
+    <p class="eyebrow">စစ်ဆေးရန်</p>
+    <h2>ကိုယ့် Channel အခြေအနေ ထည့်ပါ</h2>
+    <p class="sub">YouTube Studio ထဲက ဂဏန်းတွေ ထည့်ပါ။ မသိသေးတဲ့ အကွက်ကို ဗလာထားလို့ရပါတယ် — 0 လို့ သတ်မှတ်ပြီး စစ်ပေးပါမယ်။</p>
+    <div class="card">
+      <div class="field">
+        <label for="subs">Subscribers <small>လက်ရှိ Subscriber အရေအတွက်</small></label>
+        <input id="subs" type="number" min="0" step="1" inputmode="numeric" placeholder="ဥပမာ — 1,250">
+      </div>
+      <div class="field">
+        <label for="hours">Public Watch Hours (နောက် 12 လအတွင်း) <small>YouTube Studio → Analytics → Watch time (နောက် 365 ရက်)</small></label>
+        <input id="hours" type="number" min="0" step="1" inputmode="numeric" placeholder="ဥပမာ — 3,200">
+      </div>
+      <div class="field">
+        <label for="shorts">Shorts Views (နောက် 90 ရက်အတွင်း) <small>Shorts နဲ့ လျှောက်မယ်ဆိုရင် ထည့်ပါ — မထည့်လဲ ရပါတယ်</small></label>
+        <input id="shorts" type="number" min="0" step="1" inputmode="numeric" placeholder="ဥပမာ — 5,000,000">
+      </div>
+      <div class="cta">
+        <button class="btn primary" type="button" id="checkBtn">Eligibility စစ်ဆေးမယ် ✓</button>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="fade">
+    <p class="eyebrow">စည်းမျဉ်းအကျဉ်း</p>
+    <h2>YPP လျှောက်ဖို့ လိုအပ်ချက်</h2>
+    <p class="sub">လမ်း (၂) ခုထဲက တစ်ခုခု ပြည့်ရင် လျှောက်လို့ရပါပြီ — နှစ်ခုလုံး ပြည့်စရာ မလိုပါဘူး။</p>
+    <div class="paths">
+      <div class="path">
+        <h3>လမ်း ၁ — Long-form</h3>
+        <p><span class="big">1,000 Subs</span><br>+ <span class="big">4,000 Watch Hours</span><br>နောက် 12 လအတွင်း Public Watch Hours</p>
+      </div>
+      <div class="path">
+        <h3>လမ်း ၂ — Shorts</h3>
+        <p><span class="big">1,000 Subs</span><br>+ <span class="big">10M Shorts Views</span><br>နောက် 90 ရက်အတွင်း Shorts Views</p>
+      </div>
+    </div>
+    <div class="warn" style="margin-top:16px">
+      <p><b>⚠️ အရေးကြီးသည်</b><br>
+      Eligibility ပြည့်မီခြင်းသည် Approval အာမခံချက် မဟုတ်ပါ။ Final Approval / Rejection ကို YouTube မှ Channel တစ်ခုလုံး၏ Content နှင့် Policy Compliance ကို စစ်ဆေးပြီး ဆုံးဖြတ်ခြင်း ဖြစ်ပါတယ်။</p>
+    </div>
+  </section>
+
+  <section class="fade">
+    <p class="eyebrow">အကူအညီလိုရင်</p>
+    <h2>Monetization Service</h2>
+    <div class="card">
+      <p>Eligibility ပြည့်ပြီ (သို့) ပြည့်ခါနီးပြီဆိုရင် — AdSense ချိတ်ဆက်ပြီး Monetization လျှောက်ပေးတဲ့ ဝန်ဆောင်မှု ရှိပါတယ်။ အသေးစိတ်ကို အောက်က စာမျက်နှာမှာ ကြည့်နိုင်ပါတယ်။</p>
+      <div class="cta">
+        <a class="btn primary" href="youtube-monetization.html">Monetization Service ကြည့်ရန်</a>
+        <a class="btn ghost" href="https://t.me/AGTREMOTECRAFT202">Telegram — @AGTREMOTECRAFT202</a>
+        <a class="btn ghost" href="https://m.me/aiglobal.tec">Facebook Page CB မှာ မေးရန်</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="fade">
+    <div class="cta">
+      <a class="btn ghost" href="index.html">← Ai Global Technology သို့ ပြန်သွားရန်</a>
+    </div>
+    <p class="foot">Ai Global Technology · YPP Eligibility Checker · 1 Dec 2026</p>
+  </section>
+</div>
+<script>
+// YPP Eligibility Checker — pure client-side, no data leaves the browser.
+(function(){
+  var REQ_SUBS = 1000, REQ_HOURS = 4000, REQ_SHORTS = 10000000;
+
+  function parseNum(v){
+    if(v === null || v === undefined) return 0;
+    var s = String(v).replace(/,/g, '').trim();
+    if(s === '') return 0;
+    var n = Number(s);
+    if(!isFinite(n) || n < 0) return 0;
+    return Math.floor(n);
+  }
+
+  function fmt(n){ return n.toLocaleString('en-US'); }
+
+  function checkEligibility(subs, hours, shorts){
+    subs = parseNum(subs); hours = parseNum(hours); shorts = parseNum(shorts);
+    var hoursPath = (subs >= REQ_SUBS && hours >= REQ_HOURS);
+    var shortsPath = (subs >= REQ_SUBS && shorts >= REQ_SHORTS);
+    return {
+      subs: subs, hours: hours, shorts: shorts,
+      eligible: hoursPath || shortsPath,
+      viaHours: hoursPath, viaShorts: shortsPath,
+      subsMissing: Math.max(0, REQ_SUBS - subs),
+      hoursMissing: Math.max(0, REQ_HOURS - hours),
+      shortsMissing: Math.max(0, REQ_SHORTS - shorts)
+    };
+  }
+
+  function pct(cur, req){ return Math.min(100, Math.round(cur / req * 100)); }
+
+  function progRow(label, cur, req, unit, missing){
+    var p = pct(cur, req);
+    var note = missing === 0
+      ? '<span class="done">✓ ပြည့်ပြီ</span>'
+      : 'နောက် <b>' + fmt(missing) + '</b> ' + unit + ' လိုသေးတယ်';
+    return '<div class="prow">' +
+      '<div class="plabel"><span>' + label + '</span><span class="pct">' + fmt(cur) + ' / ' + fmt(req) + ' · ' + p + '%</span></div>' +
+      '<div class="pbar"><div class="pfill' + (missing === 0 ? ' done' : '') + '" style="width:' + p + '%"></div></div>' +
+      '<div class="pnote">' + note + '</div></div>';
+  }
+
+  function render(r){
+    var el = document.getElementById('result');
+    var html = '';
+    if(r.eligible){
+      var via = [];
+      if(r.viaHours) via.push('Watch Hours လမ်း (1,000 Subs + 4,000 Hours)');
+      if(r.viaShorts) via.push('Shorts လမ်း (1,000 Subs + 10M Shorts Views)');
+      html += '<div class="result ok"><h3>✅ လျှောက်လို့ရပါပြီ!</h3>' +
+        '<p>အကိုအမတို့ Channel က YPP Eligibility ပြည့်ပါပြီ — <b>' + via.join(' နှင့် ') + '</b> ဖြင့် လျှောက်နိုင်ပါပြီ။</p>' +
+        '<p style="margin-top:8px">⚠️ Eligibility ပြည့်တာဟာ Approval အာမခံချက် မဟုတ်ပါဘူး — YouTube က Channel Content နဲ့ Policy ကို စစ်ဆေးပြီး ဆုံးဖြတ်ပါမယ်။</p></div>';
+    } else {
+      var miss = [];
+      if(r.subsMissing > 0) miss.push('<li>Subs နောက် <b>' + fmt(r.subsMissing) + '</b> လိုသေးတယ်</li>');
+      if(r.hoursMissing > 0) miss.push('<li>Watch Hours နောက် <b>' + fmt(r.hoursMissing) + '</b> နာရီ လိုသေးတယ်</li>');
+      if(r.shortsMissing > 0) miss.push('<li>Shorts Views နောက် <b>' + fmt(r.shortsMissing) + '</b> လိုသေးတယ်</li>');
+      html += '<div class="result no"><h3>❌ ခုထိ မပြည့်သေးပါဘူး</h3>' +
+        '<p>စိတ်မပူပါနဲ့ — လမ်း (၂) ခုထဲက တစ်ခုခု ပြည့်ရင် လျှောက်လို့ရပါပြီ။</p>' +
+        '<ul class="ticks miss">' + miss.join('') + '</ul>';
+      if(r.subsMissing > 0){
+        html += '<p style="margin-top:8px">📌 သတိပြုရန် — Subs 1,000 မပြည့်သေးရင် လမ်း နှစ်ခုလုံးမှာ လျှောက်လို့မရသေးပါဘူး။ Watch Hours လမ်းရော Shorts လမ်းရော Subs 1,000 လိုပါတယ်။</p>';
+      } else {
+        html += '<p style="margin-top:8px">📌 Subs ပြည့်ပြီ — Watch Hours 4,000 ပြည့်ရင် (သို့) Shorts Views 10M ပြည့်ရင် လျှောက်လို့ရပါပြီ။ ဘယ်လမ်း ပိုနီးလဲ အောက်မှာ ကြည့်ပါ။</p>';
+      }
+      html += '</div>';
+    }
+    html += '<div class="prog">' +
+      progRow('Subscribers', r.subs, REQ_SUBS, '', r.subsMissing) +
+      progRow('Watch Hours (12 လ)', r.hours, REQ_HOURS, 'နာရီ', r.hoursMissing) +
+      progRow('Shorts Views (90 ရက်)', r.shorts, REQ_SHORTS, 'Views', r.shortsMissing) +
+      '</div>';
+    el.innerHTML = html;
+  }
+
+  document.getElementById('checkBtn').addEventListener('click', function(){
+    var r = checkEligibility(
+      document.getElementById('subs').value,
+      document.getElementById('hours').value,
+      document.getElementById('shorts').value
+    );
+    render(r);
+    document.getElementById('result').scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+
+  // gentle fade-up on scroll only — no continuous motion (dizzy-safe)
+  var els=document.querySelectorAll('.fade');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+<script src="search-index.js" defer></script>
+</body>
+</html>
