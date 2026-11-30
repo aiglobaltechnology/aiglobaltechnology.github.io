@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>အကူအညီ — Help Center — Ai Global Technology</title>
+<meta name="description" content="Facebook အကောင့် ပြန်ယူနည်း၊ ဖုန်း Storage ရှင်းနည်း၊ ဘက်ထရီ စစ်နည်း၊ Telegram နဲ့ Viber အကောင့် ပြဿနာများ — အဆင့်ဆင့် လမ်းညွှန်ချက်များ။">
+<link rel="canonical" href="https://aiglobaltechnology.github.io/help.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aiglobaltechnology.github.io/help.html">
+<meta property="og:site_name" content="Ai Global Technology">
+<meta property="og:title" content="အကူအညီ — Help Center — Ai Global Technology">
+<meta property="og:description" content="အကောင့်၊ ဖုန်း Storage၊ ဘက်ထရီ ပြဿနာတွေ — အဆင့်ဆင့် လွယ်လွယ်ရှင်းရှင်း ဖြေရှင်းနည်းများ။">
+<meta name="theme-color" content="#05080f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080f; --bg2:#0a0f1e;
+  --card:rgba(255,255,255,.04); --card2:rgba(255,255,255,.025);
+  --line:rgba(212,175,55,.22); --line2:rgba(148,197,255,.12);
+  --txt:#f2f5fc; --mut:#a7b4cf;
+  --gold:#d4af37; --gold2:#ffcf5c; --goldsoft:rgba(212,175,55,.14);
+  --red:#ff0033; --cyan:#38e1ff;
+  --gradgold:linear-gradient(92deg,#b8860b,#d4af37 35%,#ffcf5c 60%,#d4af37);
+  --grad:linear-gradient(92deg,#19b8dd,#38e1ff 55%,#8b7bff);
+  --r:26px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Noto Sans Myanmar",-apple-system,sans-serif;color:var(--txt);line-height:1.65;
+  background:
+    radial-gradient(700px 460px at 85% -80px, rgba(212,175,55,.16), transparent 62%),
+    radial-gradient(760px 540px at -12% 260px, rgba(56,225,255,.10), transparent 60%),
+    radial-gradient(600px 440px at 50% 118%, rgba(255,0,51,.06), transparent 60%),
+    var(--bg);
+  background-attachment:fixed;-webkit-text-size-adjust:100%}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,.logo{font-family:Poppins,"Noto Sans Myanmar",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 112px}
+/* gentle fade-up only — no continuous motion (dizzy-safe) */
+.fade{opacity:0;transform:translateY(10px);transition:opacity .9s ease,transform .9s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(5,8,15,.82);border-bottom:1px solid var(--line2)}
+.hbar{max-width:720px;margin:0 auto;padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitesearch{position:relative;max-width:720px;margin:0 auto;padding:0 16px 11px}
+.sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
+.sitesearch input:focus{border-color:#38e1ff}
+.sitesearch input::placeholder{color:#8fa5c4}
+.search-results{position:absolute;left:16px;right:16px;top:calc(100% - 2px);background:#0a1428;border:1px solid rgba(56,225,255,.35);border-radius:14px;overflow:hidden;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.search-results a{display:block;padding:11px 16px;color:#eef4fb;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+.search-results a:last-child{border-bottom:none}
+.search-results a b{display:block;font-size:15px}
+.search-results a small{color:#9db4cc;font-size:13px}
+.search-results a:hover,.search-results a:focus{background:rgba(56,225,255,.12)}
+.logo{font-weight:700;font-size:17px;letter-spacing:.3px;display:flex;align-items:center;gap:9px}
+.logo .dot{width:34px;height:34px;border-radius:11px;background:var(--gradgold);display:flex;align-items:center;justify-content:center;font-size:15px;color:#241a02;font-weight:800}
+.logo em{font-style:normal;background:var(--gradgold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bookbtn{background:var(--gradgold);color:#241a02;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 8px 24px rgba(212,175,55,.28)}
+.hero{padding:30px 0 6px;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:7px;margin-top:20px;padding:7px 14px;border-radius:999px;border:1px solid rgba(212,175,55,.45);background:rgba(212,175,55,.08);color:#ffe9a8;font-size:12px;font-weight:700;letter-spacing:2.2px}
+h1{font-size:32px;line-height:1.22;margin:14px 0 2px;font-weight:800;letter-spacing:.2px;text-shadow:0 0 20px rgba(255,207,92,.5),0 0 48px rgba(212,175,55,.28)}
+h1 .gold{background:var(--gradgold);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 8s linear infinite}
+@keyframes shimmer{0%{background-position:0% 0}100%{background-position:200% 0}}
+.lede{color:var(--mut);font-size:16px;margin-top:10px}
+.goldrule{width:64px;height:3px;border-radius:3px;background:var(--gradgold);margin:26px auto 0}
+section{margin-top:40px}
+.eyebrow{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:2.6px;margin-bottom:5px}
+h2{font-size:24px;font-weight:700;margin-bottom:4px;text-shadow:0 0 14px rgba(255,207,92,.35)}
+.sub{color:var(--mut);font-size:14.5px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:22px;margin-bottom:16px;backdrop-filter:blur(6px);box-shadow:0 16px 40px rgba(0,0,0,.32)}
+.card h3{font-size:19px;font-weight:700;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+ul.toc{list-style:none;margin:6px 0 4px}
+ul.toc li{margin-bottom:10px;font-size:15.5px}
+ul.toc li a{color:#dce8f8;display:block;padding:10px 14px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.03)}
+ul.toc li a b{color:var(--gold2);margin-right:8px}
+ol.steps{list-style:none;counter-reset:step;margin:12px 0 4px}
+ol.steps li{counter-increment:step;padding-left:44px;position:relative;margin-bottom:14px;font-size:15px;color:#dce8f8}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--gradgold);color:#241a02;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;box-shadow:0 4px 14px rgba(212,175,55,.35)}
+ol.steps li b{color:#fff}
+.warn{background:rgba(255,207,92,.07);border:1px solid rgba(212,175,55,.4);border-radius:var(--r);padding:20px 22px;margin-bottom:16px}
+.warn b{color:var(--gold2)}
+.warn p{color:#f3e3b3;font-size:15px}
+.stuck{margin-top:16px;padding-top:14px;border-top:1px solid var(--line2);font-size:15px;color:#dce8f8}
+.stuck a{color:var(--gold2);font-weight:700}
+.src{margin-top:10px;font-size:12.5px;color:var(--mut)}
+.note{margin-top:12px;font-size:15px;color:#dce8f8}
+.note b{color:var(--gold2)}
+.cta{display:grid;gap:10px;margin:16px 0 4px}
+.btn{min-height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:16.5px;font-weight:700;padding:14px 18px;font-family:Poppins,Inter,sans-serif}
+.btn.primary{background:var(--gradgold);color:#241a02;box-shadow:0 12px 30px rgba(212,175,55,.32)}
+.btn.ghost{border:1.5px solid rgba(212,175,55,.5);color:var(--gold2);background:rgba(212,175,55,.05)}
+.foot{margin-top:44px;text-align:center;color:var(--mut);font-size:13.5px}
+.foot a{color:var(--gold2)}
+</style>
+</head>
+<body>
+<header>
+  <div class="hbar">
+    <a class="logo" href="index.html"><span class="dot">AI</span><span>Ai Global <em>Technology</em></span></a>
+    <a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Telegram မှာ မေးရန်</a>
+  </div>
+  <div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
+</header>
+<div class="wrap">
+  <div class="hero fade">
+    <span class="kicker">✦ HELP CENTER · အကူအညီ</span>
+    <h1>အကူအညီ <span class="gold">စင်တာ</span></h1>
+    <p class="lede">မင်္ဂလာပါခင်ဗျာ 🙏 အကိုအမတို့ နေ့စဉ် ကြုံရတတ်တဲ့ အကောင့်၊ ဖုန်း Storage၊ ဘက်ထရီ ပြဿနာတွေကို အဆင့်ဆင့် လွယ်လွယ်ရှင်းရှင်း ဖြေရှင်းနည်းများ စုပေးထားပါတယ်။ လိုတဲ့ အကြောင်းအရာကို နှိပ်ပြီး ဖတ်ကြည့်ပါ။</p>
+    <div class="goldrule"></div>
+  </div>
+
+  <section class="fade">
+    <p class="eyebrow">ဘာအကူအညီလိုလဲ</p>
+    <h2>အကြောင်းအရာ ရွေးပါ</h2>
+    <div class="card">
+      <ul class="toc">
+        <li><a href="#facebook-hacked"><b>၁</b> Facebook အကောင့် ဟက်ခံရရင် / Locked ဖြစ်သွားရင် ပြန်ယူနည်း</a></li>
+        <li><a href="#phone-storage"><b>၂</b> ဖုန်း Storage ပြည့်နေရင် ၁ မိနစ်တည်း ရှင်းနည်း</a></li>
+        <li><a href="#battery"><b>၃</b> ဖုန်း ဘက်ထရီ ကုန်တာ မြန်နေရင် / Battery Health စစ်နည်း</a></li>
+        <li><a href="#telegram"><b>၄</b> Telegram အကောင့် ခိုးခံရရင် / မသိတဲ့ စက် ဝင်နေရင်</a></li>
+        <li><a href="#viber"><b>၅</b> Viber အကောင့် ခိုးခံရရင် / Chat Backup လုပ်နည်း</a></li>
+        <li><a href="#login-alert"><b>၆</b> Facebook Login Alert ရရင် ဘာလုပ်ရမလဲ</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fade" id="facebook-hacked">
+    <p class="eyebrow">၁ · FACEBOOK</p>
+    <h2>Facebook အကောင့် ဟက်ခံရရင် / Locked ဖြစ်သွားရင် ပြန်ယူနည်း</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>Message ထဲက link ကို မနှိပ်ပါနဲ့။</b> Browser မှာ <b>facebook.com/hacked</b> လို့ ကိုယ်တိုင် ရိုက်ထည့်ပါ။</li>
+        <li><b>အကောင့်ကို ရှာပြီး password အသစ် ပြောင်းပါ။</b> ဝင်လို့ရသေးရင် Settings ထဲကနေပဲ ချက်ချင်း ပြောင်းလိုက်ပါ။</li>
+        <li><b>Email + ဖုန်းနံပါတ် စစ်ပါ။</b> ကိုယ့်ဟာ မဟုတ်တဲ့ email / ဖုန်းနံပါတ် ပါလာရင် ဖြုတ်ပစ်ပါ။</li>
+        <li><b>တခြားစက်တွေ အကုန် ထွက်ခိုင်းပါ။</b> Settings → Security → Where you're logged in မှာ မသိတဲ့ စက် / မသိတဲ့ နေရာက login တွေ အကုန် Log out လုပ်ပါ။</li>
+        <li><b>Locked ဖြစ်နေရင်</b> facebook.com/hacked ကနေပဲ ID verify လုပ်ပြီး ပြန်ဖွင့်ပါ။</li>
+        <li><b>ပြန်ရပြီးရင် Two-factor authentication (2FA) ဖွင့်ပါ။</b> နောက်တစ်ခါ တစ်ယောက်ယောက် ဝင်ဖို့ ကြိုးစားရင် ကိုယ့်ဖုန်းမှာ သတိပေးစာ ရောက်မယ်။</li>
+        <li><b>သူငယ်ချင်းတွေကို သတိပေးပါ။</b> ဟက်ခံရတဲ့ အကောင့်ကနေ သူငယ်ချင်းတွေဆီ ပိုက်ဆံတောင်းတဲ့ message ပို့နိုင်ပါတယ်။</li>
+      </ol>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 24 Oct 2026 (msg 1472), 11 Nov 2026 (msg 1865), 13 Nov 2026 (msg 1913, Locked အကောင့်)။</p>
+    </div>
+  </section>
+
+  <section class="fade" id="phone-storage">
+    <p class="eyebrow">၂ · ဖုန်း STORAGE</p>
+    <h2>ဖုန်း Storage ပြည့်နေရင် ၁ မိနစ်တည်း ရှင်းနည်း</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>ဘာက နေရာယူနေလဲ အရင်ကြည့်ပါ။</b> Settings ထဲဝင် — Android ဆို Storage, iPhone ဆို General → iPhone Storage။ ပုံမှန်ဆို TikTok, WhatsApp, Gallery သုံးခုက အကြီးဆုံးပဲ။</li>
+        <li><b>Android ဆို Clear Cache လုပ်ပါ။</b> Settings → Apps → အကြီးဆုံး app ကို နှိပ် → Storage → Clear Cache။ Login မပျက်ဘူး၊ ဒေတာလည်း မပျက်ဘူး — ယာယီဖိုင်ပဲ ရှင်းတာပါ။</li>
+        <li><b>iPhone ဆို Offload App လုပ်ပါ။</b> iPhone Storage ထဲက app ကို နှိပ် → Offload App။ App ပဲ ဖျက်တာ၊ ဒေတာကျန်တယ် — နောက်မှ ပြန်ဒေါင်းရင် အတိုင်းပဲ ပြန်ရတယ်။</li>
+        <li><b>Telegram / WhatsApp auto-download ပိတ်ပါ။</b> ပုံ၊ ဗီဒီယိုတွေ အလိုလို ဒေါင်းနေတာက Storage အများဆုံး စားပါတယ်။</li>
+        <li><b>Google Photos → Free up space ကို နှိပ်ပါ။</b> Backup ပြီးသား ပုံတွေကို ဖုန်းထဲက ဖျက်ပေးပါတယ်။</li>
+        <li><b>WhatsApp → Settings → Storage and Data → Manage Storage။</b> Video အကြီးတွေ၊ ထပ်နေတဲ့ ပုံတွေကို အဲဒီမှာ တစ်ခါတည်း ဖျက်လို့ရပါတယ်။</li>
+      </ol>
+      <div class="warn">
+        <p><b>⚠️ သတိထားပါ</b><br>
+        <b>Clear Data / Clear Storage</b> ဆိုတာကိုတော့ မနှိပ်ပါနဲ့ — login ရော ဒေတာပါ ပျက်သွားမယ်။ မသိတဲ့ cleaner app တွေလည်း မသုံးပါနဲ့။</p>
+      </div>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 9 Oct 2026 (msg 986, auto-download), 11 Oct 2026 (msg 1057, cache / Offload); Sunday Short လမ်းညွှန် 29 Nov 2026 (စစ်ဆေးပြီး အချက်များ)။</p>
+    </div>
+  </section>
+
+  <section class="fade" id="battery">
+    <p class="eyebrow">၃ · ဘက်ထရီ</p>
+    <h2>ဖုန်း ဘက်ထရီ ကုန်တာ မြန်နေရင် / Battery Health စစ်နည်း</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>Screen brightness ကို Auto ထားပြီး screen timeout ကို ၃၀ စက္ကန့် ထားပါ။</b> Screen က ဘက်ထရီ အစားဆုံး အပိုင်းပါ။</li>
+        <li><b>Battery Saver / Adaptive Battery ကို ဖွင့်ထားပါ။</b> ဖုန်းက ကိုယ် သိပ်မသုံးတဲ့ app တွေကို နောက်ကွယ်မှာ အလုပ်လုပ်တာ သူ့အလိုလို လျှော့ပေးပါတယ်။</li>
+        <li><b>မသုံးတဲ့ app တွေရဲ့ background သုံးစွဲမှု ပိတ်ပါ။</b></li>
+        <li><b>Location နဲ့ Bluetooth ကို မလိုအပ်ရင် ပိတ်ထားပါ။</b> ဖွင့်ထားတာနဲ့ ဘက်ထရီ တိတ်တိတ်လေး ကုန်နေတာပါ။</li>
+        <li><b>အားသွင်းတဲ့အခါ 20% မှ 80% အတွင်း ထားပါ။</b> ဂိမ်းဆော့ရင်း / ဗီဒီယိုကြည့်ရင်း အားမသွင်းပါနဲ့။ ညဘက် အားသွင်းရင် Optimized / Adaptive Charging ဖွင့်ထားပါ။</li>
+        <li><b>iPhone ဆို Settings → Battery → Charging မှာ ကြည့်ပါ။</b> Battery Health နဲ့ 80% Charge Limit ကို အဲဒီမှာ စစ်လို့ရပါတယ်။</li>
+      </ol>
+      <p class="note"><b>Laptop အတွက် —</b> Windows 11 Laptop ဆို Command Prompt (Admin) မှာ <b>powercfg /batteryreport</b> လို့ ရိုက်ပြီး Enter နှိပ်ပါ — battery-report.html ထွက်လာပြီး ဘက်ထရီ ကျန်းမာရေး အခြေအနေ ကြည့်လို့ရပါတယ်။ Windows Settings မှာ ဘက်ထရီ ကျန်းမာရေး % ကို တိုက်ရိုက် မပြပါဘူး။</p>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 11 Oct 2026 (msg 1056, 80% အားသွင်းနည်း), 14 Nov 2026 (msg 1926, Battery Health 89% / 20–80% နည်း); Tuesday Short လမ်းညွှန် 24 Nov 2026; Battery Health Long လမ်းညွှန် 21 Nov 2026 (powercfg /batteryreport)။</p>
+    </div>
+  </section>
+
+  <section class="fade" id="telegram">
+    <p class="eyebrow">၄ · TELEGRAM</p>
+    <h2>Telegram အကောင့် ခိုးခံရရင် / မသိတဲ့ စက် ဝင်နေရင်</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>Settings → Devices ထဲ ဝင်ကြည့်ပါ။</b> ကိုယ့်အကောင့်ကို ဝင်ထားတဲ့ စက်တွေ အားလုံး မြင်ရပါမယ်။</li>
+        <li><b>မသိတဲ့ စက် / နေရာ တွေ့ရင် Terminate / Log out လုပ်ပါ။</b></li>
+        <li><b>Two-Step Verification ဖွင့်ပါ။</b> Settings → Privacy and Security → Two-Step Verification မှာ cloud password ထားပါ။</li>
+        <li><b>Recovery email ထည့်ထားပါ။</b> Password မေ့သွားရင် ပြန်ယူလို့ရအောင်ပါ။</li>
+        <li><b>ဖုန်းနံပါတ် မြင်ရမှုကို ကန့်သတ်ပါ။</b> Privacy and Security မှာ ဖုန်းနံပါတ်ကို Nobody / My Contacts ပဲ ထားပြီး Last Seen ကိုလည်း My Contacts ပဲ ထားပါ။</li>
+        <li><b>Group ထဲ ခေါ်ထည့်ခံရတာ ကန့်သတ်ပါ။</b> Settings → Privacy and Security → Groups &amp; Channels → My Contacts (သို့) Nobody ထား။ ခေါ်ထည့်ခံရပြီးရင် group က ထွက်ပြီး Report Spam လုပ်ပါ။</li>
+        <li><b>Admin အတုက DM လာပို့ရင် သတိထားပါ။</b> Link မနှိပ်ပါနဲ့၊ code တွေ မပေးပါနဲ့။</li>
+      </ol>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 10 Oct 2026 (msg 1054, Two-Step Verification / Active Sessions), 15 Nov 2026 (msg 1958, Devices + Two-Step Verification), 24 Nov 2026 (msg 2266, group ခေါ်ထည့်မှု)၊ 8 Nov 2026 (msg 1804, Admin အတု သတိပေးချက်)။</p>
+    </div>
+  </section>
+
+  <section class="fade" id="viber">
+    <p class="eyebrow">၅ · VIBER</p>
+    <h2>Viber အကောင့် ခိုးခံရရင် / Chat Backup လုပ်နည်း</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>ဖုန်းအသစ်လဲခါနီး Chat Backup အရင် လုပ်ထားပါ။</b> Google Drive / iCloud backup နဲ့ auto-backup ဖွင့်ထားရင် ဖုန်းအသစ်မှာ စကားတွေ ပြန်ရပါတယ်။</li>
+        <li><b>အကောင့် ခိုးခံရရင် ကိုယ့်ဖုန်းနံပါတ်နဲ့ ပြန်ဖွင့်ပါ။</b> ကိုယ့်နံပါတ်နဲ့ Viber ကို ပြန်ဖွင့်ပြီး SMS code နဲ့ ပြန်ယူလို့ရပါတယ်။</li>
+        <li><b>မသိတဲ့ စက် ရှိမရှိ စစ်ပါ။</b> More → Settings → Account → Desktop and Tablets မှာ မသိတဲ့ စက် ရှိရင် Deauthorize လုပ်ပါ။</li>
+        <li><b>ဖုန်း ပျောက်သွားရင် SIM ပိတ်ခိုင်းပါ။</b> Operator ကို ဖုန်းခေါ်ပြီး SIM ပိတ်ခိုင်းပါ။</li>
+        <li><b>မရသေးရင် Viber Support ကို ဆက်သွယ်ပါ။</b></li>
+        <li><b>သူငယ်ချင်းတွေကို ချက်ချင်း သတိပေးပါ။</b> ခိုးတဲ့သူက ကိုယ့်နာမည်နဲ့ ပိုက်ဆံတောင်းတဲ့ စာပို့နိုင်ပါတယ်။</li>
+        <li><b>မသိတဲ့ နံပါတ်က စာပို့လာရင် ပြန်မဖြေပါနဲ့။</b> Link မနှိပ်ပါနဲ့၊ chat info ကနေ Block လုပ်ပြီး report လုပ်ပါ။</li>
+      </ol>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 10 Nov 2026 (msg 1856, ဖုန်းလဲခါနီး backup), 17 Nov 2026 (msg 2034, ခိုးခံရရင် ပြန်ယူနည်း), 18 Nov 2026 (msg 2062, Chat Backup &amp; Restore), 30 Nov 2026 (msg 2453, spam စာ Block + Report)။</p>
+    </div>
+  </section>
+
+  <section class="fade" id="login-alert">
+    <p class="eyebrow">၆ · FACEBOOK LOGIN ALERT</p>
+    <h2>Facebook Login Alert ရရင် ဘာလုပ်ရမလဲ</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>Alert ရတာနဲ့ ချက်ချင်း စစ်ပါ။</b> ကိုယ်တိုင် login ဝင်ခဲ့တာလား၊ မဟုတ်ဘူးလား သေချာကြည့်ပါ။</li>
+        <li><b>ကိုယ့်ဟာ မဟုတ်တဲ့ login ဆိုရင် အဲဒီ session ကို Log out လုပ်ပါ။</b> Settings → Security → Where you're logged in မှာ မသိတဲ့ စက်ကို ထွက်ခိုင်းပါ။</li>
+        <li><b>Password ချက်ချင်း ပြောင်းပါ။</b></li>
+        <li><b>Login Alerts ဖွင့်ထားပါ။</b> Settings → Password and Security → Login Alerts မှာ notification + email alert ရောက်အောင် ဖွင့်ထားပါ — မသိတဲ့ စက်က ဝင်ရင် ချက်ချင်း သိရမယ်။</li>
+        <li><b>Two-factor authentication (2FA) ဖွင့်ထားပါ။</b></li>
+        <li><b>ကိုယ့်အကောင့်နဲ့ ချိတ်ထားတဲ့ email / ဖုန်းနံပါတ် မှန်မမှန် စစ်ပါ။</b></li>
+      </ol>
+      <p class="stuck">မရသေးဘူးလား? Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> မှာ လာမေးနိုင်ပါတယ်။</p>
+      <p class="src">ရင်းမြစ် — Ai Global Technology Channel: 19 Oct 2026 (msg 1231, unrecognized login alert + Where you're logged in), 16 Nov 2026 (12:21 post, Login Alerts ဖွင့်နည်း)။</p>
+    </div>
+  </section>
+
+  <section class="fade">
+    <p class="eyebrow">မေးစရာရှိလား</p>
+    <h2>အကူအညီ ထပ်လိုလား</h2>
+    <div class="card">
+      <p>ဒီစာမျက်နှာမှာ ဖြေထားတာထက် ပိုသိချင်တာ၊ ကိုယ့်အခြေအနေ မေးချင်တာရှိရင် Telegram မှာ လာမေးနိုင်ပါတယ်။ Facebook Page ရဲ့ Chat Box မှာလည်း မေးလို့ရပါတယ်။</p>
+      <div class="cta">
+        <a class="btn primary" href="https://t.me/AGTREMOTECRAFT202">Telegram @AGTREMOTECRAFT202 မှာ မေးရန်</a>
+        <a class="btn ghost" href="https://m.me/aiglobal.tec">Facebook Page CB မှာ မေးရန်</a>
+        <a class="btn ghost" href="index.html">← Ai Global Technology သို့ ပြန်သွားရန်</a>
+      </div>
+    </div>
+    <p class="foot">Ai Global Technology · Help Center · 1 Dec 2026<br>ဒီလမ်းညွှန်ချက်တွေက Ai Global Technology Telegram Channel မှာ တင်ပြီးသား အကြောင်းအရာတွေကို အခြေခံထားပါတယ်။</p>
+  </section>
+</div>
+<script>
+// gentle fade-up on scroll only — no continuous motion (dizzy-safe)
+(function(){
+  var els=document.querySelectorAll('.fade');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+<script src="search-index.js" defer></script>
+</body>
+</html>
