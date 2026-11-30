@@ -92,6 +92,7 @@ h2{font-size:24px;font-weight:700;margin-bottom:4px;text-shadow:0 0 14px rgba(25
 ul.ticks{list-style:none;margin:12px 0 4px}
 ul.ticks li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15px;color:#dce8f8}
 ul.ticks li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(212,175,55,.16);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+ul.ticks li.pending::before{content:"";background:transparent;border:1.5px solid rgba(212,175,55,.55)}
 ul.avoid{list-style:none;margin:12px 0 4px}
 ul.avoid li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15px;color:#dce8f8}
 ul.avoid li::before{content:"✕";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(255,0,51,.16);color:#ff6b81;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
@@ -207,13 +208,18 @@ ol.terms li::marker{color:var(--gold2);font-weight:700}
   </section>
 
   <section class="fade">
-    <p class="eyebrow">အောင်မြင်မှု</p>
-    <h2>YPP Approved ဖြစ်ခဲ့တဲ့ Client</h2>
+    <p class="eyebrow">CLIENT များ</p>
+    <h2>Monetization လျှောက်ထားသူ Client များ</h2>
     <div class="card">
       <ul class="ticks">
         <li><b>Naing Lin</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၆ ရက်</li>
+        <li class="pending"><b>Ye Naung</b> — စစ်ဆေးနေဆဲ (Final Review)</li>
+        <li class="pending"><b>Ko Hein Set</b> — စစ်ဆေးနေဆဲ (Final Review)</li>
+        <li class="pending"><b>Legend Script Myanmar</b> — စစ်ဆေးနေဆဲ (Channel Review)</li>
+        <li class="pending"><b>Kyawt Sandar Win</b> — AdSense ချိတ်ဆက်နေဆဲ</li>
+        <li class="pending"><b>Ra Mu</b> — Watch Hours ပြည့်ရန် စောင့်နေဆဲ (3,832/4,000)</li>
       </ul>
-      <p style="margin-top:10px;color:var(--mut)">AGT ရဲ့ ပထမဆုံး အောင်မြင်မှု ဖြစ်ပါတယ်။ နောက်ထပ် Client တွေ Approved ဖြစ်တိုင်း ဒီမှာ တစ်ကြောင်းစီ ထပ်ဖြည့်ပေးသွားပါမယ်။</p>
+      <p style="margin-top:10px;color:var(--mut)">✓ အမှန်ခြစ်ပါတဲ့ Client က YPP Approved ဖြစ်ပြီးသူပါ။ Approved ဖြစ်တိုင်း အမှန်ခြစ် ထပ်ထည့်ပေးသွားပါမယ်။</p>
     </div>
   </section>
 
