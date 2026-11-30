@@ -17,9 +17,15 @@ a{color:#38e1ff;text-decoration:none}
 .bookbtn{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;font-weight:700;padding:9px 16px;border-radius:999px;font-size:14px}
 .navlink{color:#38e1ff;font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid rgba(56,225,255,.35);white-space:nowrap}
 .tools{display:flex;gap:12px;align-items:center}
+.title-row{display:flex;align-items:center;gap:12px}
+.lang-toggle{display:inline-flex;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(56,225,255,.35);border-radius:999px;padding:7px 12px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:13px;font-weight:600;color:#8fa5c4;cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.lang-toggle .lt-en,.lang-toggle .lt-mm{opacity:.65}
+.lang-toggle[data-lang="en"] .lt-en,.lang-toggle[data-lang="mm"] .lt-mm{opacity:1;color:#eef4fb;font-weight:700}
+.lang-toggle .lt-sep{opacity:.4}
 @media (max-width:559px){
   .hbar{flex-direction:column;align-items:stretch;gap:10px;padding-top:14px}
   .hbar .logo{align-self:flex-start}
+  .title-row{justify-content:space-between;width:100%}
   .tools{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}
   .tools::-webkit-scrollbar{display:none}
   .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
@@ -55,7 +61,7 @@ li{margin-bottom:6px}
 </style>
 </head>
 <body>
-<div class="hbar"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><nav class="tools"><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a></nav><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
+<div class="hbar"><div class="title-row"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-en">EN</span><span class="lt-sep"> | </span><span class="lt-mm">မြန်မာ</span></button></div><nav class="tools"><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a></nav><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
 <div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
 <div class="wrap">
 <a class="backlink" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ဆောင်းပါးများ</a>
@@ -155,5 +161,6 @@ window.addEventListener('pointerup',function(){dragOn=false;});
 </script>
 
 <script src="search-index.js" defer></script>
+<script src="i18n.js" defer></script>
 </body>
 </html>

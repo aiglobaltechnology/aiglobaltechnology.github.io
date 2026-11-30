@@ -57,6 +57,11 @@ header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rg
 .bookbtn{background:var(--grad);color:#03222e;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 8px 22px rgba(56,225,255,.3)}
 .navlink{color:var(--cyan);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 .tools{display:flex;gap:12px;align-items:center}
+.title-row{display:flex;align-items:center;gap:12px}
+.lang-toggle{display:inline-flex;align-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:13px;font-weight:600;color:#8fa5c4;cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.lang-toggle .lt-en,.lang-toggle .lt-mm{opacity:.65}
+.lang-toggle[data-lang="en"] .lt-en,.lang-toggle[data-lang="mm"] .lt-mm{opacity:1;color:#eef4fb;font-weight:700}
+.lang-toggle .lt-sep{opacity:.4}
 .sitesearch{position:relative;max-width:720px;margin:0 auto;padding:0 16px 11px}
 .sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
 .sitesearch input:focus{border-color:#38e1ff}
@@ -271,6 +276,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
   /* mobile header: title alone on top, tools in one line, Book a Service centred on its own row (2026-12-01) */
   .hbar{flex-direction:column;align-items:stretch;gap:10px;padding-top:14px}
   .hbar .logo{align-self:flex-start}
+  .title-row{justify-content:space-between;width:100%}
   .tools{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none}
   .tools::-webkit-scrollbar{display:none}
   .tools .navlink{flex:0 0 auto;padding:7px 10px;font-size:13.5px}
@@ -300,7 +306,10 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
 <body>
 <header>
   <div class="hbar">
-    <div class="logo"><span class="dot">Ai</span><span>Ai <em>Global Technology</em></span></div>
+    <div class="title-row">
+      <div class="logo"><span class="dot">Ai</span><span>Ai <em>Global Technology</em></span></div>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-en">EN</span><span class="lt-sep"> | </span><span class="lt-mm">မြန်မာ</span></button>
+    </div>
     <nav class="tools">
       <a class="navlink" href="phones.html">📱 Phones</a>
       <a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a>
@@ -728,6 +737,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
 
 </script>
 <script src="search-index.js" defer></script>
+<script src="i18n.js" defer></script>
 
 <style>
 #agtChatBtn{position:fixed;right:18px;bottom:84px;z-index:9998;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;border:none;border-radius:999px;padding:13px 18px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-weight:700;font-size:14.5px;box-shadow:0 10px 30px rgba(37,99,235,.45);cursor:pointer}
