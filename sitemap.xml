@@ -16,6 +16,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aiglobaltechnology.github.io/help.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/ypp-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aiglobaltechnology.github.io/blog.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -27,6 +37,36 @@
   </url>
   <url>
     <loc>https://aiglobaltechnology.github.io/blog-ai-video-apps.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-phone-storage-full.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-phone-battery-drain.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-facebook-hacked-recovery.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-ai-language-teacher.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-viber-change-number.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aiglobaltechnology.github.io/blog-mobile-editing-apps.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

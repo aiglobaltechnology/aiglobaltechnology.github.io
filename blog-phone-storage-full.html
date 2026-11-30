@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ဖုန်း Storage ပြည့်နေရင် ၁ မိနစ်တည်း ရှင်းနည်း — Ai Global Technology</title>
+<meta name="description" content="ဖုန်း storage ပြည့်နေရင် ၁ မိနစ်တည်း ရှင်းနည်း — Android ရော iPhone ရော ရတယ်။ Clear Cache, Offload App, Google Photos နဲ့ WhatsApp ရှင်းနည်း။">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,"Noto Sans Myanmar",-apple-system,sans-serif;background:#070d1f;color:#eaf2ff;line-height:1.75}
+a{color:#38e1ff;text-decoration:none}
+.hbar{max-width:860px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-family:Poppins,"Noto Sans Myanmar",sans-serif;font-weight:800;font-size:18px}
+.logo .dot{display:inline-flex;background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;border-radius:9px;padding:2px 8px;margin-right:8px}
+.bookbtn{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;font-weight:700;padding:9px 16px;border-radius:999px;font-size:14px}
+.navlink{color:#38e1ff;font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid rgba(56,225,255,.35);white-space:nowrap}
+.sitesearch{position:relative;max-width:860px;margin:0 auto;padding:0 20px 12px}
+.sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
+.sitesearch input:focus{border-color:#38e1ff}
+.sitesearch input::placeholder{color:#8fa5c4}
+.search-results{position:absolute;left:20px;right:20px;top:calc(100% - 2px);background:#0a1428;border:1px solid rgba(56,225,255,.35);border-radius:14px;overflow:hidden;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.search-results a{display:block;padding:11px 16px;color:#eef4fb;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+.search-results a:last-child{border-bottom:none}
+.search-results a b{display:block;font-size:15px}
+.search-results a small{color:#9db4cc;font-size:13px}
+.search-results a:hover,.search-results a:focus{background:rgba(56,225,255,.12)}
+.wrap{max-width:860px;margin:0 auto;padding:10px 20px 60px}
+.eyebrow{color:#ffcf5c;font-weight:700;letter-spacing:2px;font-size:12.5px;margin:22px 0 6px}
+h1{font-family:Poppins,"Noto Sans Myanmar",sans-serif;font-size:30px;line-height:1.35;margin-bottom:10px}
+h2{font-family:Poppins,"Noto Sans Myanmar",sans-serif;font-size:21px;margin:26px 0 8px}
+p,li{color:#c7d6ee;font-size:16.5px}
+.meta{color:#8fa5c4;font-size:13.5px;margin-bottom:18px}
+.card{display:block;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:19px;padding:20px;margin-bottom:14px}
+.card h3{font-family:Poppins,"Noto Sans Myanmar",sans-serif;font-size:19px;color:#fff;margin-bottom:6px}
+ol,ul{margin:8px 0 8px 22px}
+li{margin-bottom:6px}
+.cta{background:rgba(255,207,92,.08);border:1px solid rgba(255,207,92,.4);border-radius:19px;padding:20px;margin-top:30px}
+.cta b{color:#ffe1a1}
+.btn{display:inline-block;background:linear-gradient(135deg,#d99406,#ffcf5c);color:#3a2a00;font-weight:800;padding:12px 20px;border-radius:13px;margin-top:12px;font-family:Poppins,sans-serif}
+.foot{color:#8fa5c4;font-size:13.5px;text-align:center;padding:26px 0 10px}
+.backlink{display:inline-flex;align-items:center;gap:7px;margin:16px 0 4px;padding:9px 16px;border-radius:999px;background:rgba(56,225,255,.1);border:1px solid rgba(56,225,255,.35);color:#8be9ff;font-weight:600;font-size:14.5px;text-decoration:none}
+.backbtn{position:fixed;left:16px;bottom:16px;z-index:900;display:inline-flex;align-items:center;gap:7px;padding:12px 20px;border-radius:999px;background:rgba(16,32,54,.55);border:1.5px solid rgba(255,255,255,.4);color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.45),inset 0 1.5px 2px rgba(255,255,255,.5),inset 0 -5px 10px rgba(255,255,255,.12);-webkit-backdrop-filter:blur(10px) saturate(1.7);backdrop-filter:blur(10px) saturate(1.7)}
+.backbtn:active{filter:brightness(1.35)}
+</style>
+</head>
+<body>
+<div class="hbar"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
+<div class="sitesearch"><input id="siteSearch" type="search" placeholder="ရှာရန်… ဥပမာ Facebook အကောင့်၊ ဘက်ထရီ၊ YPP" autocomplete="off" aria-label="Search the site"><div class="search-results" id="searchResults" hidden></div></div>
+<div class="wrap">
+<a class="backlink" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ဆောင်းပါးများ</a>
+
+<div class="eyebrow">BLOG · ဖုန်း</div>
+<h1>ဖုန်း Storage ပြည့်နေရင် ၁ မိနစ်တည်း ရှင်းနည်း</h1>
+<p class="meta">Kyaw Thet Paing · Ai Global Technology · ထုတ်ဝေသည့်ရက် — ၉ အောက်တိုဘာ ၂၀၂၆</p>
+
+<p>ဖုန်း storage ပြည့်နေလို့ ဓာတ်ပုံရိုက်မရဘူးလား? အဲဒါ ၁ မိနစ်တည်း ရှင်းလို့ရတယ်။ ဖျက်စရာ မလိုဘူး — ဘာက နေရာယူနေလဲဆိုတာ အရင် ကြည့်ပြီး၊ မလိုတဲ့ ယာယီဖိုင်တွေပဲ ရှင်းလိုက်ရုံပဲ။ Android ရော iPhone ရော ရတယ်။</p>
+
+<h2>အဆင့် ၁ — ဘာက နေရာယူနေလဲ အရင်ကြည့်</h2>
+<p>Android ဆို Settings ထဲ ဝင် → Storage။ iPhone ဆို Settings → General → iPhone Storage။ အဲဒီမှာ ဘာ app က နေရာအများဆုံး ယူနေလဲဆိုတာ တစ်ခါတည်း မြင်ရတယ်။ ပုံမှန်ဆို TikTok, WhatsApp, Gallery သုံးခုက အကြီးဆုံးပဲ။</p>
+
+<h2>အဆင့် ၂ — Cache ရှင်း / Offload လုပ်</h2>
+<p><b>Android ဆို</b> — Settings → Apps → အကြီးဆုံး app ကို နှိပ် → Storage → Clear Cache။ Login မပျက်ဘူး၊ ဒေတာလည်း မပျက်ဘူး — ယာယီဖိုင်ပဲ ရှင်းတာ။</p>
+<p><b>iPhone ဆို</b> — iPhone Storage ထဲက app ကို နှိပ် → Offload App။ App ပဲ ဖျက်တာ၊ ဒေတာကျန်တယ် — နောက်မှ ပြန်ဒေါင်းရင် အတိုင်းပဲ ပြန်ရတယ်။</p>
+
+<h2>အဆင့် ၃ — ဓာတ်ပုံနဲ့ WhatsApp ကို ရှင်း</h2>
+<p>Google Photos ထဲက Free up space ကို နှိပ် — backup ပြီးသား ပုံတွေကို ဖုန်းထဲက ဖျက်ပေးတယ်။ WhatsApp ထဲကြတော့ Settings → Storage and Data → Manage Storage — video အကြီးတွေ၊ ထပ်နေတဲ့ ပုံတွေကို အဲဒီမှာ တစ်ခါတည်း ဖျက်လို့ရတယ်။</p>
+
+<h2>သတိထားရမယ့် တစ်ခုတည်း</h2>
+<p><b>Clear Data / Clear Storage ဆိုတာကိုတော့ မနှိပ်နဲ့</b> — login ရော ဒေတာပါ ပျက်သွားမယ်။ Clear Cache နဲ့ မတူဘူး၊ ဒါကိုတော့ လုံးဝ မနှိပ်မိအောင် သတိထားပါ။</p>
+
+<p>နောက်ထပ် အကူအညီ လိုရင် Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> ကို ဆက်သွယ်ပါ။</p>
+
+<a class="backbtn" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ပြန်ရန်</a>
+<div class="foot">© Ai Global Technology · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
+</div>
+
+<style>
+#agtChatBtn{position:fixed;right:18px;bottom:84px;z-index:9998;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;border:none;border-radius:999px;padding:13px 18px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-weight:700;font-size:14.5px;box-shadow:0 10px 30px rgba(37,99,235,.45);cursor:pointer}
+#agtChatBtn svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#agtChatPanel{position:fixed;right:18px;bottom:144px;z-index:9999;width:460px;max-width:calc(100vw - 20px);height:700px;max-height:calc(100vh - 160px);display:none;flex-direction:column;background:#0a1428;border:1px solid rgba(56,225,255,.35);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);font-family:Inter,'Noto Sans Myanmar',sans-serif}
+#agtChatPanel.open{display:flex}
+.agt-head{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;padding:10px 16px}
+.agt-head b{font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:15.5px;display:block}
+.agt-head span{font-size:12.5px;opacity:.92}
+#agtMsgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:9px;background:#070d1f}
+.agt-m{max-width:94%;padding:11px 14px;border-radius:15px;font-size:15.5px;line-height:1.75;white-space:pre-wrap;word-wrap:break-word}
+.agt-bot{background:rgba(255,255,255,.07);color:#eaf2ff;border:1px solid rgba(255,255,255,.1);align-self:flex-start;border-bottom-left-radius:5px}
+.agt-user{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;align-self:flex-end;border-bottom-right-radius:5px}
+.agt-m a{color:#ffcf5c;font-weight:700}
+.agt-chips-wrap{display:flex;align-items:center;background:#0a1428;border-top:1px solid rgba(255,255,255,.08);padding:4px 6px}.agt-chips{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 4px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#38e1ff rgba(255,255,255,.08);cursor:grab}.agt-chips::-webkit-scrollbar{height:6px}.agt-chips::-webkit-scrollbar-track{background:rgba(255,255,255,.08);border-radius:3px}.agt-chips::-webkit-scrollbar-thumb{background:#38e1ff;border-radius:3px}.agt-arrow{background:rgba(56,225,255,.15);color:#aee9ff;border:1px solid rgba(56,225,255,.4);border-radius:10px;width:30px;height:36px;font-size:22px;line-height:1;cursor:pointer;flex:0 0 auto}
+.agt-chip{background:rgba(56,225,255,.12);color:#aee9ff;border:1px solid rgba(56,225,255,.35);border-radius:999px;padding:7px 12px;font-size:13.5px;cursor:pointer;font-family:'Noto Sans Myanmar',sans-serif;white-space:nowrap;flex:0 0 auto}
+.agt-in{display:flex;gap:8px;padding:10px 12px;background:#0a1428;border-top:1px solid rgba(255,255,255,.08)}
+#agtText{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;color:#fff;padding:10px 12px;font-size:14.5px;font-family:'Noto Sans Myanmar',sans-serif;outline:none}
+#agtSend{background:linear-gradient(135deg,#2563eb,#38e1ff);color:#fff;border:none;border-radius:12px;padding:10px 15px;font-weight:700;cursor:pointer;font-family:Poppins,sans-serif}
+</style>
+<button id="agtChatBtn" aria-label="Chat"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>ဈေးနှုန်း မေးရန်</button>
+<div id="agtChatPanel">
+  <div class="agt-head"><b>🤖 Ai Global Technology</b><span>ဈေးနှုန်း / ဝန်ဆောင်မှု မေးခွန်းများ — ချက်ချင်း အလိုအလျောက် ဖြေပေးပါတယ်</span></div>
+  <div id="agtMsgs"></div>
+  <div class="agt-chips-wrap"><button class="agt-arrow" id="agtPrev" aria-label="Previous">&#8249;</button><div class="agt-chips" id="agtChips"></div><button class="agt-arrow" id="agtNext" aria-label="Next">&#8250;</button></div>
+  <div class="agt-in"><input id="agtText" type="text" placeholder="မေးခွန်း ရိုက်ထည့်ပါ..."><button id="agtSend">Send</button></div>
+</div>
+<script>
+(function(){
+var TG='<a href="https://t.me/AGTREMOTECRAFT202" target="_blank">@AGTREMOTECRAFT202</a>';
+var ANSWERS=[
+ {k:['ai video','aivideo','script ပါ','script မပါ','အေအိုင် ဗီဒီယို','ai ဗီဒီယို'], a:'🎬 AI Video Creation ဈေးနှုန်းပါ (၁ မိနစ် စာ):\n• Script မပါ — 50,000 Ks\n• Script ပါ — 45,000 Ks\nAI Scene, Character, အသံ, Editing အကုန် ပါဝင်ပါတယ်။ မှာယူရန်: '+TG},
+ {k:['edit','တည်းဖြတ်','reel','tiktok video','youtube video'], a:'✂️ Video Editing ဈေးနှုန်းပါ:\n• ပုံမှန် Editing — ၁ မိနစ် 40,000 Ks မှစ\n• Basic (5–10 မိနစ်) — 45,000 Ks\n• Short Video / Reels — 25,000 – 50,000 Ks\n• YouTube (10–30 မိနစ်) — 80,000 – 150,000 Ks\n• Advanced / Motion Graphics — 120,000 Ks မှစ\n📌 ပြင်ဆင်ခွင့် ၃ ကြိမ် အခမဲ့ — ၃ ကြိမ်ကျော် ၁ ကြိမ် ပြင် 3,000 Ks\nမှာယူရန်: '+TG},
+ {k:['ပြင်ဆင်','revision','ပြင်'], a:'📌 ပြင်ဆင်ခွင့် မူဝါဒပါ: Video Editing မှာ ပြင်ဆင်ခွင့် ၃ ကြိမ် အခမဲ့ ပါဝင်ပါတယ်။ ၃ ကြိမ်ထက် ကျော်ရင် ၁ ကြိမ် ပြင်တိုင်း 3,000 Ks ထပ်မံ ကျသင့်ပါမယ်။ မှာယူရန်: '+TG},
+ {k:['thumbnail','poster','logo','design','ဒီဇိုင်း','ပိုစတာ'], a:'🎨 Graphic Design ဈေးနှုန်းပါ:\n• Thumbnail / Poster / Product Poster — တစ်ပုံ 25,000 Ks\n• Logo Design — 50,000 – 150,000 Ks\n• Branding Package — 150,000 Ks မှစ\nမှာယူရန်: '+TG},
+ {k:['prompt'], a:'✨ AI Prompt Services ဈေးနှုန်းပါ:\n• Image / Video Prompt (တစ်ခုချင်း) — 5,000 Ks မှစ\n• Prompt Packs (Multi-Scene / Commercial / Character) — 20,000 – 50,000 Ks\nမှာယူရန်: '+TG},
+ {k:['monthly','package','လစဉ်','လအလိုက်'], a:'📦 Monthly Content Packages:\n• Starter — 300,000 Ks / လ\n• Creator — 600,000 Ks / လ\n• Business — 1,000,000 Ks / လ\n(Thumbnail / Poster / Prompt များ မပါဝင်ပါ — သီးခြား မှာယူရပါတယ်) ဆက်သွယ်ရန်: '+TG},
+ {k:['course','သင်တန်း','batch','သင်ခန်း'], a:'🎓 AI Video သင်တန်း (ဖုန်းတစ်လုံးတည်းနဲ့ AI Video ဖန်တီးနည်း):\n• Batch 1 — 45,000 Ks (လူ ၂၀ သာ)\n• Module 0–8, ဖုန်းတစ်လုံးတည်းနဲ့ သင်နိုင်ပါတယ်\nအသေးစိတ် စာမျက်နှာရဲ့ Course အပိုင်းမှာ ကြည့်နိုင်ပါတယ်။ စာရင်းသွင်းရန်: '+TG},
+ {k:['recovery','hack','အကောင့်','account','monetization','monetise','monetize','ငွေရှာ'], a:'🛡️ Facebook Account Recovery, Social Media Account Service နဲ့ Monetization Service တွေ ရပါတယ်။ ဈေးနှုန်းက အခြေအနေအပေါ် မူတည်လို့ တိုက်ရိုက် မေးပေးပါ: '+TG},
+ {k:['pay','ငွေချေ','kbz','wave','ဘယ်လိုပေး'], a:'💳 ငွေချေနည်းပါ: KBZPay / WavePay ရပါတယ်။ လုံခြုံရေးအတွက် ငွေလွှဲရမယ့် နံပါတ်ကို order အတည်ပြုပြီးမှသာ chat မှာ ပေးပါတယ်။ Order တင်ရန်: '+TG},
+ {k:['ကြာ','how long','duration','ရက်လောက်'], a:'⏱️ ကြာချိန်က ပရောဂျက် အမျိုးအစား/အရွယ်အစားပေါ် မူတည်ပါတယ်။ တိကျတဲ့ အချိန် သိရဖို့ ပရောဂျက် အကြောင်း ပြောပြီး မေးပေးပါ: '+TG},
+ {k:['order','မှာ','မှာယူ','ဆက်သွယ်','contact','telegram','တင်ချင်'], a:'📩 မှာယူရန် / ဆက်သွယ်ရန်:\nTelegram — '+TG+'\nသို့မဟုတ် Ai Global Technology Facebook Page မှာလည်း မေးနိုင်ပါတယ်။'},
+ {k:['ဈေး','price','ကျပ်','how much','ဘယ်လောက်'], a:'💰 ဈေးနှုန်း အကျဉ်းချုပ်:\n• AI Video — ၁ မိနစ် 45,000 – 50,000 Ks\n• Video Editing — ၁ မိနစ် 40,000 Ks မှစ\n• Graphic Design — တစ်ပုံ 25,000 Ks\n• AI Prompt — 5,000 Ks မှစ\n• Monthly Package — 300,000 Ks မှစ\nအသေးစိတ် သိချင်တာ ရိုက်မေးပါ — ဥပမာ "AI Video ဈေး"'},
+ {k:['မင်္ဂလာ','hello','hi','hey','ဟယ်လို'], a:'မင်္ဂလာပါ! 🙏 Ai Global Technology ရဲ့ ဝန်ဆောင်မှု ဈေးနှုန်းတွေ မေးနိုင်ပါတယ် — အောက်က ခလုတ်လေးတွေ နှိပ်ရုံနဲ့ ချက်ချင်း ဖြေပေးပါတယ်။'}
+];
+var FALLBACK='ဒီမေးခွန်းကို တိကျအောင် ဖြေပေးဖို့ Telegram မှာ တိုက်ရိုက် မေးပေးပါနော် 🙏 '+TG+' — ဈေးနှုန်း သိချင်ရင် "ဈေး" လို့ ရိုက်ရုံနဲ့ အကျဉ်းချုပ် ပြပေးပါတယ်။';
+var CHIPS=['🎬 AI Video ဈေး','✂️ Editing ဈေး','🎨 Design ဈေး','✨ Prompt ဈေး','📦 Monthly Package','🎓 သင်တန်း','📩 မှာယူရန်'];
+var panel=document.getElementById('agtChatPanel'), msgs=document.getElementById('agtMsgs'), chips=document.getElementById('agtChips'), input=document.getElementById('agtText'), greeted=false;
+function addMsg(text,who){var d=document.createElement('div');d.className='agt-m '+who;if(who==='agt-user'){d.textContent=text;}else{d.innerHTML=text;}msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+function answer(q){var s=q.toLowerCase();for(var i=0;i<ANSWERS.length;i++){for(var j=0;j<ANSWERS[i].k.length;j++){if(s.indexOf(ANSWERS[i].k[j])!==-1){return ANSWERS[i].a;}}}return FALLBACK;}
+function send(q){q=(q||'').trim();if(!q)return;addMsg(q,'agt-user');input.value='';setTimeout(function(){addMsg(answer(q),'agt-bot');},280);}
+document.getElementById('agtChatBtn').addEventListener('click',function(){panel.classList.toggle('open');if(panel.classList.contains('open')&&!greeted){greeted=true;addMsg('မင်္ဂလာပါ! 🙏 ဝန်ဆောင်မှု ဈေးနှုန်းတွေ၊ သင်တန်း အကြောင်းတွေ မေးနိုင်ပါတယ်။ အောက်က ခလုတ်လေးတွေ နှိပ်ပါ၊ ဒါမှမဟုတ် ရိုက်မေးပါ။','agt-bot');}});
+CHIPS.forEach(function(c){var b=document.createElement('button');b.className='agt-chip';b.textContent=c;b.addEventListener('click',function(){send(c.replace(/^[^\wက-႟]+/,'').trim()||c);});chips.appendChild(b);});
+document.getElementById('agtSend').addEventListener('click',function(){send(input.value);});
+input.addEventListener('keydown',function(e){if(e.key==='Enter'){send(input.value);}});
+var prevB=document.getElementById('agtPrev'),nextB=document.getElementById('agtNext');
+prevB.addEventListener('click',function(){chips.scrollBy({left:-220,behavior:'smooth'});});
+nextB.addEventListener('click',function(){chips.scrollBy({left:220,behavior:'smooth'});});
+chips.addEventListener('wheel',function(e){e.preventDefault();chips.scrollLeft+=e.deltaY;},{passive:false});
+var dragOn=false,dragX=0,dragL=0;
+chips.addEventListener('pointerdown',function(e){dragOn=true;dragX=e.clientX;dragL=chips.scrollLeft;});
+window.addEventListener('pointermove',function(e){if(dragOn){chips.scrollLeft=dragL-(e.clientX-dragX);}});
+window.addEventListener('pointerup',function(){dragOn=false;});
+})();
+</script>
+
+<script src="search-index.js" defer></script>
+</body>
+</html>
