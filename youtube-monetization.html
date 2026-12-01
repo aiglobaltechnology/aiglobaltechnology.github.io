@@ -94,6 +94,7 @@ ul.ticks li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15p
 ul.ticks li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(212,175,55,.16);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
 ul.ticks li.pending::before{content:"";background:transparent;border:1.5px solid rgba(212,175,55,.55)}
 ul.ticks.ok-green li:not(.pending)::before{background:rgba(34,197,94,.18);color:#4ade80}
+ul.ticks li .num{color:var(--gold2);font-weight:700;margin-right:2px}
 ul.avoid{list-style:none;margin:12px 0 4px}
 ul.avoid li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15px;color:#dce8f8}
 ul.avoid li::before{content:"✕";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(255,0,51,.16);color:#ff6b81;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
@@ -213,12 +214,12 @@ ol.terms li::marker{color:var(--gold2);font-weight:700}
     <h2>Monetization လျှောက်ထားသူ Client များ</h2>
     <div class="card">
       <ul class="ticks ok-green">
-        <li><b>Naing Lin</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၆ ရက်</li>
-        <li class="pending"><b>Ye Naung</b> — စစ်ဆေးနေဆဲ (Final Review)</li>
-        <li><b>Ko Hein Set</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၄ ရက်</li>
-        <li class="pending"><b>Legend Script Myanmar</b> — စစ်ဆေးနေဆဲ (Channel Review)</li>
-        <li class="pending"><b>Kyawt Sandar Win</b> — AdSense ချိတ်ဆက်နေဆဲ</li>
-        <li class="pending"><b>Ra Mu</b> — Watch Hours ပြည့်ရန် စောင့်နေဆဲ (3,832/4,000)</li>
+        <li><span class="num">1.</span> <b>Naing Lin</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၆ ရက်</li>
+        <li class="pending"><span class="num">2.</span> <b>Ye Naung</b> — စစ်ဆေးနေဆဲ (Final Review)</li>
+        <li><span class="num">3.</span> <b>Ko Hein Set</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၄ ရက်</li>
+        <li class="pending"><span class="num">4.</span> <b>Legend Script Myanmar</b> — စစ်ဆေးနေဆဲ (Channel Review)</li>
+        <li class="pending"><span class="num">5.</span> <b>Kyawt Sandar Win</b> — AdSense ချိတ်ဆက်နေဆဲ</li>
+        <li class="pending"><span class="num">6.</span> <b>Ra Mu</b> — Watch Hours ပြည့်ရန် စောင့်နေဆဲ (3,832/4,000)</li>
       </ul>
       <p style="margin-top:10px;color:var(--mut)">✓ အမှန်ခြစ်ပါတဲ့ Client က YPP Approved ဖြစ်ပြီးသူပါ။ Approved ဖြစ်တိုင်း အမှန်ခြစ် ထပ်ထည့်ပေးသွားပါမယ်။</p>
     </div>
