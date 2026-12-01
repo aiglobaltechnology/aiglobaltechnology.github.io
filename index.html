@@ -854,16 +854,30 @@ window.addEventListener('pointerup',function(){dragOn=false;});
 
 <script>
 // mobile header collapse: scroll down -> title only, scroll up / back to top -> full header (2026-12-01)
+// FIX 2026-12-01: the old 4px direction flip made the header bounce (page shook) on slow scrolls —
+// now it needs 24px of sustained movement in one direction before toggling, and lastY only moves on a toggle.
 (function(){
   var header = document.querySelector('header');
   if(!header) return;
   var lastY = window.scrollY || 0;
+  var ticking = false;
   function onScroll(){
-    var y = window.scrollY || 0;
-    if(y <= 60){ header.classList.remove('collapsed'); }
-    else if(y > lastY + 4){ header.classList.add('collapsed'); }
-    else if(y < lastY - 4){ header.classList.remove('collapsed'); }
-    lastY = y;
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      ticking = false;
+      var y = window.scrollY || 0;
+      if(y <= 60){
+        header.classList.remove('collapsed');
+        lastY = y;
+      } else if(y > lastY + 24){
+        header.classList.add('collapsed');
+        lastY = y;
+      } else if(y < lastY - 24){
+        header.classList.remove('collapsed');
+        lastY = y;
+      }
+    });
   }
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
