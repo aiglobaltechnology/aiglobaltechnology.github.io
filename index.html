@@ -58,10 +58,15 @@ header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rg
 .navlink{color:var(--cyan);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 .tools{display:flex;gap:12px;align-items:center}
 .title-row{display:flex;align-items:center;gap:12px}
-.lang-toggle{display:inline-flex;align-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:13px;font-weight:600;color:#8fa5c4;cursor:pointer;white-space:nowrap;flex:0 0 auto}
-.lang-toggle .lt-en,.lang-toggle .lt-mm{opacity:.65}
-.lang-toggle[data-lang="en"] .lt-en,.lang-toggle[data-lang="mm"] .lt-mm{opacity:1;color:#eef4fb;font-weight:700}
-.lang-toggle .lt-sep{opacity:.4}
+.lang-toggle{position:relative;width:76px;height:30px;flex:0 0 auto;padding:0;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;cursor:pointer;transition:background .25s ease,border-color .25s ease}
+.lang-toggle .lt-knob{position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.45);transition:left .25s ease}
+.lang-toggle .lt-en,.lang-toggle .lt-mm{position:absolute;top:50%;transform:translateY(-50%);font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:12px;font-weight:700;color:#eef4fb;transition:opacity .2s ease}
+.lang-toggle .lt-en{right:11px;opacity:1}
+.lang-toggle .lt-mm{left:11px;opacity:0}
+.lang-toggle[data-lang="mm"]{background:#22c55e;border-color:#22c55e}
+.lang-toggle[data-lang="mm"] .lt-knob{left:calc(100% - 26px)}
+.lang-toggle[data-lang="mm"] .lt-en{opacity:0}
+.lang-toggle[data-lang="mm"] .lt-mm{opacity:1}
 .sitesearch{position:relative;max-width:720px;margin:0 auto;padding:0 16px 11px}
 .sitesearch input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid rgba(56,225,255,.35);background:rgba(255,255,255,.06);color:#eef4fb;font-size:15px;font-family:inherit;outline:none}
 .sitesearch input:focus{border-color:#38e1ff}
@@ -310,7 +315,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;text-al
   <div class="hbar">
     <div class="title-row">
       <div class="logo"><span class="dot">Ai</span><span>Ai <em>Global Technology</em></span></div>
-      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-en">EN</span><span class="lt-sep"> | </span><span class="lt-mm">မြန်မာ</span></button>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-knob"></span><span class="lt-en">EN</span><span class="lt-mm">မြ</span></button>
     </div>
     <nav class="tools">
       <a class="navlink" href="phones.html">📱 Phones</a>
