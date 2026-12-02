@@ -2,6 +2,7 @@
 <html lang="my">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brand Characters & Copyright — Ai Global Technology</title>
 <meta name="description" content="The official Ai Global Technology brand characters — the actor character and the AI robot logo character. © 2026 Ai Global Technology (Kyaw Thet Paing). All rights reserved; unauthorized use prohibited.">
@@ -97,7 +98,7 @@ li{margin-bottom:6px}
 <p>Character တွေ သုံးခွင့် တောင်းချင်ရင် <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> ကို ဆက်သွယ်နိုင်ပါတယ်။</p>
 
 <a class="backbtn" href="index.html" onclick="if(window.history.length>1){window.history.back();return false}">← ပြန်ရန်</a>
-<div class="foot">© Ai Global Technology · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
+<div class="foot">© Ai Global Technology · All rights reserved · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
 </div>
 
 <style>
@@ -168,6 +169,32 @@ var dragOn=false,dragX=0,dragL=0;
 chips.addEventListener('pointerdown',function(e){dragOn=true;dragX=e.clientX;dragL=chips.scrollLeft;});
 window.addEventListener('pointermove',function(e){if(dragOn){chips.scrollLeft=dragL-(e.clientX-dragX);}});
 window.addEventListener('pointerup',function(){dragOn=false;});
+})();
+</script>
+
+
+<style>
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
+#agtProtectToast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:#0a1428;border:1px solid rgba(56,225,255,.4);color:#eaf2ff;font:600 13.5px Poppins,'Noto Sans Myanmar',sans-serif;padding:11px 18px;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:10000;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
+#agtProtectToast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+<script>
+(function(){
+  var toast=document.createElement('div');toast.id='agtProtectToast';toast.textContent='© Ai Global Technology — ကူးယူခြင်း မပြုလုပ်ပါနဲ့';document.body.appendChild(toast);
+  var t=null;
+  function show(){toast.classList.add('show');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('show')},2200);}
+  function editable(el){return el&&/^(INPUT|TEXTAREA)$/.test(el.tagName);}
+  document.addEventListener('contextmenu',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('dragstart',function(e){if(e.target&&e.target.tagName==='IMG')e.preventDefault();});
+  document.addEventListener('copy',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('keydown',function(e){
+    if(editable(e.target))return;
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&['c','x','u','s','a'].indexOf(k)>=0){e.preventDefault();show();}
+    if(k==='f12'||((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].indexOf(k)>=0)){e.preventDefault();show();}
+  });
 })();
 </script>
 

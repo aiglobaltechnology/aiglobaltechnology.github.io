@@ -121,6 +121,7 @@ ol.terms li::marker{color:var(--gold2);font-weight:700}
 .foot{margin-top:44px;text-align:center;color:var(--mut);font-size:13.5px}
 .foot a{color:var(--gold2)}
 </style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'">
 </head>
 <body>
 <header>
@@ -332,5 +333,31 @@ ol.terms li::marker{color:var(--gold2);font-weight:700}
 })();
 </script>
 <script src="search-index.js" defer></script>
+<!-- AGT Protect (2026-12-02) — copy deterrent: blocks right-click save, image drag, copy/cut/select-all/view-source shortcuts + shows a copyright toast. Inputs stay editable/copyable. Stops CASUAL copying only — anything on screen can still be screenshotted. -->
+<style>
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
+#agtProtectToast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:#0a1428;border:1px solid rgba(56,225,255,.4);color:#eaf2ff;font:600 13.5px Poppins,'Noto Sans Myanmar',sans-serif;padding:11px 18px;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:10000;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
+#agtProtectToast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+<script>
+(function(){
+  var toast=document.createElement('div');toast.id='agtProtectToast';toast.textContent='© Ai Global Technology — ကူးယူခြင်း မပြုလုပ်ပါနဲ့';document.body.appendChild(toast);
+  var t=null;
+  function show(){toast.classList.add('show');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('show')},2200);}
+  function editable(el){return el&&/^(INPUT|TEXTAREA)$/.test(el.tagName);}
+  document.addEventListener('contextmenu',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('dragstart',function(e){if(e.target&&e.target.tagName==='IMG')e.preventDefault();});
+  document.addEventListener('copy',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('keydown',function(e){
+    if(editable(e.target))return;
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&['c','x','u','s','a'].indexOf(k)>=0){e.preventDefault();show();}
+    if(k==='f12'||((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].indexOf(k)>=0)){e.preventDefault();show();}
+  });
+})();
+</script>
+
 </body>
 </html>

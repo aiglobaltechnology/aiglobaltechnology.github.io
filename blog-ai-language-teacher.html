@@ -2,6 +2,7 @@
 <html lang="my">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI ကို ကိုယ့်ရဲ့ ဘာသာစကား ဆရာ အဖြစ် သုံးနည်း — Ai Global Technology</title>
 <meta name="description" content="AI ကို Personal Language Teacher အဖြစ် သုံးနည်း — အဆင့်လိုက် သင်ပေးတာ၊ Speaking လေ့ကျင့်တာ၊ ကူးယူသုံးလို့ရတဲ့ Master Prompt အပါ။">
@@ -18,10 +19,15 @@ a{color:#38e1ff;text-decoration:none}
 .navlink{color:#38e1ff;font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:999px;border:1px solid rgba(56,225,255,.35);white-space:nowrap}
 .tools{display:flex;gap:12px;align-items:center}
 .title-row{display:flex;align-items:center;gap:12px}
-.lang-toggle{display:inline-flex;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(56,225,255,.35);border-radius:999px;padding:7px 12px;font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:13px;font-weight:600;color:#8fa5c4;cursor:pointer;white-space:nowrap;flex:0 0 auto}
-.lang-toggle .lt-en,.lang-toggle .lt-mm{opacity:.65}
-.lang-toggle[data-lang="en"] .lt-en,.lang-toggle[data-lang="mm"] .lt-mm{opacity:1;color:#eef4fb;font-weight:700}
-.lang-toggle .lt-sep{opacity:.4}
+.lang-toggle{position:relative;width:76px;height:30px;flex:0 0 auto;padding:0;background:rgba(255,255,255,.06);border:1px solid rgba(56,225,255,.35);border-radius:999px;cursor:pointer;transition:background .25s ease,border-color .25s ease}
+.lang-toggle .lt-knob{position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.45);transition:left .25s ease}
+.lang-toggle .lt-en,.lang-toggle .lt-mm{position:absolute;top:50%;transform:translateY(-50%);font-family:Poppins,'Noto Sans Myanmar',sans-serif;font-size:12px;font-weight:700;color:#eef4fb;transition:opacity .2s ease}
+.lang-toggle .lt-en{right:11px;opacity:1}
+.lang-toggle .lt-mm{left:11px;opacity:0}
+.lang-toggle[data-lang="mm"]{background:#22c55e;border-color:#22c55e}
+.lang-toggle[data-lang="mm"] .lt-knob{left:calc(100% - 26px)}
+.lang-toggle[data-lang="mm"] .lt-en{opacity:0}
+.lang-toggle[data-lang="mm"] .lt-mm{opacity:1}
 @media (max-width:559px){
   .hbar{flex-direction:column;align-items:stretch;gap:10px;padding-top:14px}
   .hbar .logo{align-self:flex-start}
@@ -61,7 +67,7 @@ li{margin-bottom:6px}
 </style>
 </head>
 <body>
-<div class="hbar"><div class="title-row"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-en">EN</span><span class="lt-sep"> | </span><span class="lt-mm">မြန်မာ</span></button></div><nav class="tools"><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a></nav><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
+<div class="hbar"><div class="title-row"><a class="logo" href="index.html"><span class="dot">Ai</span>Ai Global Technology</a><button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span class="lt-knob"></span><span class="lt-en">EN</span><span class="lt-mm">မြ</span></button></div><nav class="tools"><a class="navlink" href="phones.html">📱 Phones</a><a class="navlink" href="https://aiglobaltechnology.github.io/agt-typing/">⌨️ Typing</a><a class="navlink" href="monetize.html">📈 Monetize</a><a class="navlink" href="help.html">🆘 အကူအညီ</a></nav><a class="bookbtn" href="https://t.me/AGTREMOTECRAFT202">Book a Service</a></div>
 <div class="wrap">
 <a class="backlink" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ဆောင်းပါးများ</a>
 
@@ -81,7 +87,7 @@ li{margin-bottom:6px}
 <p>နေ့တိုင်း သင်ခန်းစာ တိုတိုလေး တစ်ခု လုပ်သွားရုံပဲ — AI က အမှားကို ပြင်၊ မေးခွန်းမေး၊ သင်ခန်းစာ အဆုံးမှာ စစ်ပေးမယ်။ အကိုအမတို့ ဘယ် ဘာသာစကားကို သင်ချင်လဲ? နောက်ထပ် အကူအညီ လိုရင် Telegram <a href="https://t.me/AGTREMOTECRAFT202">@AGTREMOTECRAFT202</a> ကို ဆက်သွယ်ပါ။</p>
 
 <a class="backbtn" href="blog.html" onclick="if(window.history.length>1){window.history.back();return false}">← ပြန်ရန်</a>
-<div class="foot">© Ai Global Technology · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
+<div class="foot">© Ai Global Technology · All rights reserved · <a href="index.html">Home</a> · <a href="phones.html">Phones</a> · <a href="https://aiglobaltechnology.github.io/agt-typing/">Typing</a> · <a href="blog.html">Blog</a> · <a href="help.html">အကူအညီ</a> · <a href="brand.html">Brand &amp; Copyright</a> · <a href="https://t.me/UCEXPRLFcGdB8NmrrTut6Wwg">Telegram Channel</a></div>
 </div>
 
 <style>
@@ -152,6 +158,32 @@ var dragOn=false,dragX=0,dragL=0;
 chips.addEventListener('pointerdown',function(e){dragOn=true;dragX=e.clientX;dragL=chips.scrollLeft;});
 window.addEventListener('pointermove',function(e){if(dragOn){chips.scrollLeft=dragL-(e.clientX-dragX);}});
 window.addEventListener('pointerup',function(){dragOn=false;});
+})();
+</script>
+
+
+<style>
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
+#agtProtectToast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:#0a1428;border:1px solid rgba(56,225,255,.4);color:#eaf2ff;font:600 13.5px Poppins,'Noto Sans Myanmar',sans-serif;padding:11px 18px;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:10000;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
+#agtProtectToast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+<script>
+(function(){
+  var toast=document.createElement('div');toast.id='agtProtectToast';toast.textContent='© Ai Global Technology — ကူးယူခြင်း မပြုလုပ်ပါနဲ့';document.body.appendChild(toast);
+  var t=null;
+  function show(){toast.classList.add('show');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('show')},2200);}
+  function editable(el){return el&&/^(INPUT|TEXTAREA)$/.test(el.tagName);}
+  document.addEventListener('contextmenu',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('dragstart',function(e){if(e.target&&e.target.tagName==='IMG')e.preventDefault();});
+  document.addEventListener('copy',function(e){if(editable(e.target))return;e.preventDefault();show();});
+  document.addEventListener('keydown',function(e){
+    if(editable(e.target))return;
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&['c','x','u','s','a'].indexOf(k)>=0){e.preventDefault();show();}
+    if(k==='f12'||((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].indexOf(k)>=0)){e.preventDefault();show();}
+  });
 })();
 </script>
 
