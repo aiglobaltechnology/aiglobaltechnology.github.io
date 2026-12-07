@@ -95,6 +95,19 @@ ul.ticks li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;he
 ul.ticks li.pending::before{content:"";background:transparent;border:1.5px solid rgba(212,175,55,.55)}
 ul.ticks.ok-green li:not(.pending)::before{background:rgba(34,197,94,.18);color:#4ade80}
 ul.ticks li .num{color:var(--gold2);font-weight:700;margin-right:2px}
+table.app-table{width:100%;border-collapse:collapse;font-size:15px}
+.app-table th{text-align:left;color:var(--mut);font-size:12px;letter-spacing:1.6px;font-weight:700;padding:6px 10px;border-bottom:1px solid var(--line2)}
+.app-table th.st,.app-table td.st{text-align:center}
+.app-table td{padding:12px 10px;border-bottom:1px solid rgba(255,255,255,.06);vertical-align:middle}
+.app-table tr:last-child td{border-bottom:none}
+.app-table .num{color:var(--gold2);font-weight:700}
+.app-table .date{color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.ok{background:rgba(34,197,94,.18);color:#4ade80;border:1px solid rgba(74,222,128,.45)}
+.pill.rev{background:rgba(255,207,92,.13);color:#ffcf5c;border:1px solid rgba(255,207,92,.45)}
+.pill.app{background:rgba(56,225,255,.12);color:#38e1ff;border:1px solid rgba(56,225,255,.45)}
+.pill.fin{background:rgba(192,132,252,.14);color:#d8b4fe;border:1px solid rgba(192,132,252,.45)}
+@media(max-width:560px){.app-table{font-size:14px}.pill{font-size:12px;padding:3px 9px}}
 ul.avoid{list-style:none;margin:12px 0 4px}
 ul.avoid li{padding-left:32px;position:relative;margin-bottom:10px;font-size:15px;color:#dce8f8}
 ul.avoid li::before{content:"✕";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(255,0,51,.16);color:#ff6b81;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
@@ -214,15 +227,16 @@ ol.terms li::marker{color:var(--gold2);font-weight:700}
     <p class="eyebrow">CLIENT များ</p>
     <h2>Monetization လျှောက်ထားသူ Client များ</h2>
     <div class="card">
-      <ul class="ticks ok-green">
-        <li><span class="num">1.</span> <b>Naing Lin</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၆ ရက်</li>
-        <li class="pending"><span class="num">2.</span> <b>Ye Naung</b> — AdSense Review</li>
-        <li><span class="num">3.</span> <b>Ko Hein Set</b> — YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၄ ရက်</li>
-        <li class="pending"><span class="num">4.</span> <b>Legend Script Myanmar</b> — Appeal Review</li>
-        <li class="pending"><span class="num">5.</span> <b>Kyawt Sandar Win</b> — AdSense Review</li>
-        <li class="pending"><span class="num">6.</span> <b>Ra Mu</b> — Appeal Review</li>
-        <li class="pending"><span class="num">7.</span> <b>Dr Sein Lan Khin</b> — Final Review</li>
-      </ul>
+      <table class="app-table">
+        <tr><th style="width:38px">#</th><th>Client</th><th class="st">Status</th></tr>
+        <tr><td class="num">1.</td><td><b>Naing Lin</b><br><span class="date">YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၆ ရက်</span></td><td class="st"><span class="pill ok">✓ Approved</span></td></tr>
+        <tr><td class="num">2.</td><td><b>Ye Naung</b></td><td class="st"><span class="pill rev">AdSense Review</span></td></tr>
+        <tr><td class="num">3.</td><td><b>Ko Hein Set</b><br><span class="date">YPP Approved · ၂၀၂၆ နိုဝင်ဘာ ၂၄ ရက်</span></td><td class="st"><span class="pill ok">✓ Approved</span></td></tr>
+        <tr><td class="num">4.</td><td><b>Legend Script Myanmar</b></td><td class="st"><span class="pill app">Appeal Review</span></td></tr>
+        <tr><td class="num">5.</td><td><b>Kyawt Sandar Win</b></td><td class="st"><span class="pill rev">AdSense Review</span></td></tr>
+        <tr><td class="num">6.</td><td><b>Ra Mu</b></td><td class="st"><span class="pill app">Appeal Review</span></td></tr>
+        <tr><td class="num">7.</td><td><b>Dr Sein Lan Khin</b></td><td class="st"><span class="pill fin">Final Review</span></td></tr>
+      </table>
       <p style="margin-top:10px;color:var(--mut)">✓ အမှန်ခြစ်ပါတဲ့ Client က YPP Approved ဖြစ်ပြီးသူပါ။ Approved ဖြစ်တိုင်း အမှန်ခြစ် ထပ်ထည့်ပေးသွားပါမယ်။</p>
     </div>
   </section>
