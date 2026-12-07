@@ -418,13 +418,21 @@
   "en": "Note: Thumbnail, Poster & AI Prompt services are NOT included in monthly packages — ordered separately.",
   "mm": "မှတ်ချက် — Thumbnail၊ Poster နဲ့ AI Prompt ဝန်ဆောင်မှုတွေက လစဉ် Package တွေမှာ မပါဝင်ပါဘူး — သီးသန့် မှာယူရပါမယ်။"
  },
- "Facebook Account Recovery, Social Media Account Service & Monetization Service are also available — pricing depends on your case, please": {
-  "en": "Facebook Account Recovery, Social Media Account Service & Monetization Service are also available — pricing depends on your case, please",
-  "mm": "Facebook Account Recovery၊ Social Media Account Service နဲ့ Monetization Service တွေလည်း ရပါတယ် — ဈေးနှုန်းကတော့ သင့် အခြေအနေပေါ် မူတည်ပါတယ်၊ ကျေးဇူးပြုပြီး"
+ "Facebook Account Recovery & Social Media Account Service are also available — pricing depends on your case, please": {
+  "en": "Facebook Account Recovery & Social Media Account Service are also available — pricing depends on your case, please",
+  "mm": "Facebook Account Recovery နဲ့ Social Media Account Service တွေလည်း ရပါတယ် — ဈေးနှုန်းကတော့ သင့် အခြေအနေပေါ် မူတည်ပါတယ်၊ ကျေးဇူးပြုပြီး"
  },
  "ask directly": {
   "en": "ask directly",
   "mm": "တိုက်ရိုက် မေးပေးပါ"
+ },
+ "YouTube Monetization Service — please": {
+  "en": "YouTube Monetization Service — please",
+  "mm": "YouTube Monetization Service ကတော့ — ကျေးဇူးပြုပြီး"
+ },
+ "ask on Facebook Page CB": {
+  "en": "ask on Facebook Page CB",
+  "mm": "Facebook Page CB မှာ မေးပေးပါ"
  },
  "PORTFOLIO": {
   "en": "PORTFOLIO",
