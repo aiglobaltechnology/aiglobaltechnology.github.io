@@ -850,6 +850,10 @@
   "en": "AI By One Class — 80,000 Ks / month",
   "mm": "AI By One Class — 80,000 Ks / month"
  },
+ "👥 ၁၀ ယောက် တစ်သုတ် group class မကြာမီ လာပါမယ် — လောဆယ်တော့ By One (တစ်ယောက်ချင်း) ပဲ လက်ခံပါသေးတယ်။": {
+  "en": "👥 A 10-person group class batch is coming soon — for now, only By One (one-by-one) places are open.",
+  "mm": "👥 ၁၀ ယောက် တစ်သုတ် group class မကြာမီ လာပါမယ် — လောဆယ်တော့ By One (တစ်ယောက်ချင်း) ပဲ လက်ခံပါသေးတယ်။"
+ },
  "Join AI By One Class — Message Me": {
   "en": "Join AI By One Class — Message Me",
   "mm": "AI By One Class တက်ရန် — ကျွန်တော့်ကို စာပို့ပါ"
