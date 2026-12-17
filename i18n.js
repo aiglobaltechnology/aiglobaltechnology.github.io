@@ -178,9 +178,9 @@
   "en": "AI Video Creation",
   "mm": "AI Video ဖန်တီးခြင်း"
  },
- "From 50,000 Ks / minute": {
-  "en": "From 50,000 Ks / minute",
-  "mm": "တစ်မိနစ် 50,000 Ks ကနေ စပါတယ်"
+ "USD $10 / second (1080p)": {
+  "en": "USD $10 / second (1080p)",
+  "mm": "တစ်စက္ကန့် USD $10 (1080p)"
  },
  "Scroll-stopping AI videos for your brand or product — actor-style presenters, product promos and story ads, produced end-to-end.": {
   "en": "Scroll-stopping AI videos for your brand or product — actor-style presenters, product promos and story ads, produced end-to-end.",
@@ -294,17 +294,33 @@
   "en": "🎬 AI Video Creation",
   "mm": "🎬 AI Video ဖန်တီးခြင်း"
  },
- "Per minute of finished video": {
-  "en": "Per minute of finished video",
-  "mm": "ပြီးစီးတဲ့ ဗီဒီယို တစ်မိနစ်အတွက်"
+ "Per second of finished video · minimum 4 seconds": {
+  "en": "Per second of finished video · minimum 4 seconds",
+  "mm": "ပြီးစီးတဲ့ ဗီဒီယို တစ်စက္ကန့်အတွက် · အနည်းဆုံး 4 စက္ကန့်"
  },
- "1 Minute — Script မပါ (No Script)": {
-  "en": "1 Minute — No Script",
-  "mm": "၁ မိနစ် — Script မပါ"
+ "Full HD 1080p (1920 × 1080)": {
+  "en": "Full HD 1080p (1920 × 1080)",
+  "mm": "Full HD 1080p (1920 × 1080)"
  },
- "1 Minute — Script ပါ (Script Included)": {
-  "en": "1 Minute — Script Included",
-  "mm": "၁ မိနစ် — Script ပါ"
+ "4K UHD (3840 × 2160)": {
+  "en": "4K UHD (3840 × 2160)",
+  "mm": "4K UHD (3840 × 2160)"
+ },
+ "4 seconds (minimum)": {
+  "en": "4 seconds (minimum)",
+  "mm": "4 စက္ကန့် (အနည်းဆုံး)"
+ },
+ "10 seconds": {
+  "en": "10 seconds",
+  "mm": "10 စက္ကန့်"
+ },
+ "30 seconds": {
+  "en": "30 seconds",
+  "mm": "30 စက္ကန့်"
+ },
+ "60 seconds": {
+  "en": "60 seconds",
+  "mm": "60 စက္ကန့်"
  },
  "✂️ Video Editing": {
   "en": "✂️ Video Editing",

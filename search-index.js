@@ -10,7 +10,7 @@
     { t: "Service Price List · ဈေးနှုန်း", k: "price စျေး ဈေးနှုန်း pricing cost", u: "index.html#pricing", d: "AI Video · Video Editing · Design ဈေးနှုန်းများ" },
     { t: "AI Video Course · သင်တန်း", k: "course သင်တန်း AI video သင်တန်း batch", u: "index.html#course", d: "ဖုန်းတစ်လုံးတည်းနဲ့ AI Video သင်တန်း — Batch 1" },
     { t: "Free AI Tools · အခမဲ့", k: "free tools အခမဲ့ Google Flow Leonardo Higgsfield YouTube Create", u: "index.html#freetools", d: "အခမဲ့ သုံးလို့ရတဲ့ AI tool များ" },
-    { t: "AI Video Creation", k: "AI video creation ဗီဒီယို ဖန်တီး", u: "index.html#services", d: "Scroll-stopping AI videos — 50,000 Ks/min" },
+    { t: "AI Video Creation", k: "AI video creation ဗီဒီယို ဖန်တီး", u: "index.html#services", d: "Scroll-stopping AI videos — USD $10/sec (1080p)" },
     { t: "Video Editing", k: "video editing ဗီဒီယို တည်းဖြတ် CapCut", u: "index.html#services", d: "Retention-focused editing — from 40,000 Ks/min" },
     { t: "Reviews · သုံးသပ်ချက်များ", k: "review reviews rating သုံးသပ်ချက်", u: "index.html#reviews", d: "Facebook Page မှာ Review ရေးရန်" },
     // --- Help Center ---
