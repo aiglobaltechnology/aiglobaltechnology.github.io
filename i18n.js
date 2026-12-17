@@ -682,10 +682,6 @@
   "en": "LEARN WITH ME",
   "mm": "ကျွန်တော်နဲ့အတူ သင်ယူပါ"
  },
- "Create AI videos with just your phone — the exact workflow I use every day.": {
-  "en": "Create AI videos with just your phone — the exact workflow I use every day.",
-  "mm": "ဖုန်းတစ်လုံးတည်းနဲ့ AI Video တွေ ဖန်တီးပါ — ကျွန်တော် နေ့တိုင်း သုံးနေတဲ့ Workflow အတိုင်းပါပဲ။"
- },
  "ဖုန်းတစ်လုံးတည်းနဲ့ AI Video ဖန်တီးနည်း": {
   "en": "How to Create AI Videos with Just One Phone",
   "mm": "ဖုန်းတစ်လုံးတည်းနဲ့ AI Video ဖန်တီးနည်း"
@@ -693,30 +689,6 @@
  "📱 Phone only — no PC needed": {
   "en": "📱 Phone only — no PC needed",
   "mm": "📱 ဖုန်းတစ်လုံးတည်းနဲ့ — PC မလိုဘူး"
- },
- "🎬 33 lessons": {
-  "en": "🎬 33 lessons",
-  "mm": "🎬 သင်ခန်းစာ ၃၃ ခု"
- },
- "🗓 4 weeks": {
-  "en": "🗓 4 weeks",
-  "mm": "🗓 ၄ ပတ်"
- },
- "💬 Lessons + Q&A on Telegram": {
-  "en": "💬 Lessons + Q&A on Telegram",
-  "mm": "💬 Telegram မှာ သင်ခန်းစာတွေ + Q&A"
- },
- "Beginner-friendly — starts from zero (Module 0 included)": {
-  "en": "Beginner-friendly — starts from zero (Module 0 included)",
-  "mm": "အစပြုသူတွေနဲ့ အဆင်ပြေတယ် — သုညမှ စတင်ပါတယ် (Module 0 ပါဝင်တယ်)"
- },
- "Recorded lessons — learn anytime, videos stay available after the course": {
-  "en": "Recorded lessons — learn anytime, videos stay available after the course",
-  "mm": "Record လုပ်ထားတဲ့ သင်ခန်းစာတွေ — ကြိုက်တဲ့အချိန် လေ့လာလို့ရတယ်၊ သင်တန်းပြီးသွားလည်း Video တွေ ဆက်ရှိနေမယ်"
- },
- "Daily Q&A with me during the 4 weeks": {
-  "en": "Daily Q&A with me during the 4 weeks",
-  "mm": "၄ ပတ်အတွင်း ကျွန်တော်နဲ့ နေ့စဉ် Q&A"
  },
  "Who this course is for": {
   "en": "Who this course is for",
@@ -742,97 +714,21 @@
   "en": "What you will learn — full curriculum",
   "mm": "ဘာတွေ သင်ရမလဲ — သင်ရိုးညွှန်းတမ်း အပြည့်အစုံ"
  },
- "Module 0 — Before You Start": {
-  "en": "Module 0 — Before You Start",
-  "mm": "Module 0 — မစခင်မှာ"
- },
- "START HERE": {
-  "en": "START HERE",
-  "mm": "ဒီကနေ စပါ"
- },
- "What AI video really is, exactly what you need (and checking you already have it), and how to use the course group. Zero experience assumed.": {
-  "en": "What AI video really is, exactly what you need (and checking you already have it), and how to use the course group. Zero experience assumed.",
-  "mm": "AI Video ဆိုတာ တကယ်ဘာလဲ၊ ဘာတွေ လိုအပ်လဲ (ပြီးတော့ သင့်မှာ ရှိပြီးသားလား စစ်ဆေးတာ)၊ သင်တန်း Group ကို ဘယ်လိုသုံးရမလဲဆိုတာ။ အတွေ့အကြုံ လုံးဝမရှိလည်း ရပါတယ်။"
- },
- "Module 1 — Setting Up Your Apps": {
-  "en": "Module 1 — Setting Up Your Apps",
-  "mm": "Module 1 — သင့် App တွေ ပြင်ဆင်ခြင်း"
- },
  "WEEK 1": {
   "en": "WEEK 1",
   "mm": "အပတ် ၁"
- },
- "Create your Google account, install CapCut, get into Google Flow, and organize your phone storage and folders like a creator.": {
-  "en": "Create your Google account, install CapCut, get into Google Flow, and organize your phone storage and folders like a creator.",
-  "mm": "Google အကောင့် ဖွင့်တာ၊ CapCut သွင်းတာ၊ Google Flow ထဲ ဝင်တာ၊ ပြီးတော့ ဖုန်းရဲ့ Storage နဲ့ Folder တွေကို Creator တစ်ယောက်လို စနစ်တကျ စီစဉ်တာ။"
- },
- "Module 2 — Creating AI Images": {
-  "en": "Module 2 — Creating AI Images",
-  "mm": "Module 2 — AI ပုံတွေ ဖန်တီးခြင်း"
  },
  "WEEK 2": {
   "en": "WEEK 2",
   "mm": "အပတ် ၂"
  },
- "Your first AI image, the 3-part prompt formula, building your own character — and the key skill: generating the SAME character again and again.": {
-  "en": "Your first AI image, the 3-part prompt formula, building your own character — and the key skill: generating the SAME character again and again.",
-  "mm": "သင့်ရဲ့ ပထမဆုံး AI ပုံ၊ အပိုင်း ၃ ပိုင်းပါတဲ့ Prompt Formula၊ ကိုယ်ပိုင် Character တစ်ခု တည်ဆောက်တာ — ပြီးတော့ အရေးကြီးဆုံး Skill ဖြစ်တဲ့ တူညီတဲ့ Character ကို ထပ်ခါထပ်ခါ ပြန်ထုတ်နိုင်တဲ့ နည်းပညာ။"
- },
- "Module 3 — Turning Images into AI Video": {
-  "en": "Module 3 — Turning Images into AI Video",
-  "mm": "Module 3 — ပုံကနေ AI Video ပြောင်းလုပ်နည်း"
- },
- "Animate a still image, the scene-prompt formula, the only 4 camera words you need first, and adding spoken dialogue.": {
-  "en": "Animate a still image, the scene-prompt formula, the only 4 camera words you need first, and adding spoken dialogue.",
-  "mm": "ငြိမ်နေတဲ့ပုံကို လှုပ်ရှားအောင် လုပ်နည်း၊ scene prompt ရေးတဲ့ ပုံသေနည်း၊ အရင်ဆုံး သိထားရမယ့် camera စကားလုံး ၄ လုံးတည်းနဲ့ စကားပြောထည့်နည်း။"
- },
- "Module 4 — Fixing Common Problems": {
-  "en": "Module 4 — Fixing Common Problems",
-  "mm": "Module 4 — အဖြစ်များတဲ့ ပြဿနာတွေ ဖြေရှင်းနည်း"
- },
  "WEEK 3": {
   "en": "WEEK 3",
   "mm": "အပတ် ၃"
  },
- "When a result is not right: retry the smart way, avoid and fix broken text, remove watermarks — plus a save-it troubleshooting table for every common problem.": {
-  "en": "When a result is not right: retry the smart way, avoid and fix broken text, remove watermarks — plus a save-it troubleshooting table for every common problem.",
-  "mm": "ထွက်လာတဲ့ ရလဒ် မကောင်းရင် ထက်မြက်တဲ့နည်းနဲ့ ပြန်ကြိုးစားနည်း၊ ပျက်နေတဲ့ စာသားတွေ မဖြစ်အောင် ကာကွယ်ပြီး ပြင်နည်း၊ watermark ဖျက်နည်း — ပြဿနာ အဖြစ်များတာတိုင်းအတွက် သိမ်းထားလို့ရတဲ့ ပြဿနာရှာဖွေ ဖြေရှင်းဇယားလည်း ပါပါတယ်။"
- },
- "Module 5 — Editing in CapCut": {
-  "en": "Module 5 — Editing in CapCut",
-  "mm": "Module 5 — CapCut နဲ့ တည်းဖြတ်နည်း"
- },
- "Start a project, cut and join scenes, add captions and music, and export a clean finished video from your phone.": {
-  "en": "Start a project, cut and join scenes, add captions and music, and export a clean finished video from your phone.",
-  "mm": "Project အသစ် စဖွင့်နည်း၊ scene တွေ ဖြတ်ညှပ်ဆက်နည်း၊ စာတန်းနဲ့ သီချင်းထည့်နည်း၊ ပြီးတော့ ဖုန်းကနေပဲ သန့်ရှင်းတဲ့ ဗီဒီယိုအချောကို export လုပ်နည်း။"
- },
- "Module 6 — Writing Stories That Hook": {
-  "en": "Module 6 — Writing Stories That Hook",
-  "mm": "Module 6 — ဆွဲဆောင်မှုရှိတဲ့ ဇာတ်လမ်း ရေးနည်း"
- },
  "WEEK 4": {
   "en": "WEEK 4",
   "mm": "အပတ် ၄"
- },
- "Story structure (beginning, middle, end), the first 3 seconds, splitting a story into scenes, and writing dialogue people actually listen to.": {
-  "en": "Story structure (beginning, middle, end), the first 3 seconds, splitting a story into scenes, and writing dialogue people actually listen to.",
-  "mm": "ဇာတ်လမ်း ဖွဲ့စည်းပုံ (အစ၊ အလယ်၊ အဆုံး)၊ ပထမ ၃ စက္ကန့်၊ ဇာတ်လမ်းကို scene တွေ ခွဲရေးနည်း၊ ပြီးတော့ လူတွေ တကယ် နားထောင်ချင်တဲ့ စကားပြောတွေ ရေးနည်း။"
- },
- "Module 7 — Publishing Your Videos": {
-  "en": "Module 7 — Publishing Your Videos",
-  "mm": "Module 7 — ကိုယ့်ဗီဒီယိုတွေ တင်နည်း"
- },
- "Posting on TikTok the right way, captions and hashtags that help discovery, and the 3 copyright rules you must never break.": {
-  "en": "Posting on TikTok the right way, captions and hashtags that help discovery, and the 3 copyright rules you must never break.",
-  "mm": "TikTok မှာ မှန်မှန်ကန်ကန် တင်နည်း၊ ရှာဖွေတွေ့ဖို့ ကူညီပေးတဲ့ စာတန်းနဲ့ hashtag တွေ၊ ပြီးတော့ ဘယ်တော့မှ မချိုးရမယ့် မူပိုင်ခွင့် စည်းမျဉ်း ၃ ခု။"
- },
- "Module 8 — Your First Income": {
-  "en": "Module 8 — Your First Income",
-  "mm": "Module 8 — ကိုယ့်ရဲ့ ပထမဆုံး ဝင်ငွေ"
- },
- "3 realistic ways to earn with this skill, how to find your first client, and building your portfolio. Ends with a Final Project that ties everything together.": {
-  "en": "3 realistic ways to earn with this skill, how to find your first client, and building your portfolio. Ends with a Final Project that ties everything together.",
-  "mm": "ဒီပညာနဲ့ တကယ် ငွေရှာလို့ရတဲ့ နည်းလမ်း ၃ ခု၊ ပထမဆုံး client ရှာနည်း၊ ပြီးတော့ ကိုယ့် portfolio တည်ဆောက်နည်း။ နောက်ဆုံးမှာ သင်ထားသမျှ အကုန်လုံးကို စုစည်းထားတဲ့ Final Project နဲ့ အဆုံးသတ်မှာပါ။"
  },
  "See full curriculum ▾": {
   "en": "See full curriculum ▾",
@@ -842,13 +738,145 @@
   "en": "Show less ▴",
   "mm": "လျှော့ပြရန် ▴"
  },
- "Batch 1 — 45,000 Ks · Limited to 20 students": {
-  "en": "Batch 1 — 45,000 Ks · Limited to 20 students",
-  "mm": "Batch 1 — 45,000 Ks · ကျောင်းသား 20 ယောက်သာ လက်ခံပါတယ်"
+ "AI By One": {
+  "en": "AI By One",
+  "mm": "AI By One"
  },
- "Join Batch 1 — Message Me": {
-  "en": "Join Batch 1 — Message Me",
-  "mm": "Batch 1 တက်ရန် — ကျွန်တော့်ကို စာပို့ပါ"
+ "Class": {
+  "en": "Class",
+  "mm": "Class"
+ },
+ "One-by-one AI class — 1 month, 12 lessons, 90 minutes each, taught around your own final project.": {
+  "en": "One-by-one AI class — 1 month, 12 lessons, 90 minutes each, taught around your own final project.",
+  "mm": "တစ်ယောက်ချင်း သင်ကြားတဲ့ AI class — ၁ လ၊ သင်ခန်းစာ ၁၂ ခု၊ တစ်ခု ၉၀ မိနစ်၊ ကိုယ့်ရဲ့ final project ကို အခြေခံပြီး သင်ပေးပါတယ်။"
+ },
+ "AI By One Class — တစ်ယောက်ချင်း သင်ကြားမှု": {
+  "en": "AI By One Class — One-by-One Teaching",
+  "mm": "AI By One Class — တစ်ယောက်ချင်း သင်ကြားမှု"
+ },
+ "👤 One-by-one teaching": {
+  "en": "👤 One-by-one teaching",
+  "mm": "👤 တစ်ယောက်ချင်း သင်ကြားမှု"
+ },
+ "🎬 12 lessons": {
+  "en": "🎬 12 lessons",
+  "mm": "🎬 သင်ခန်းစာ ၁၂ ခု"
+ },
+ "🗓 1 month": {
+  "en": "🗓 1 month",
+  "mm": "🗓 ၁ လ"
+ },
+ "⏱ 90 minutes per lesson": {
+  "en": "⏱ 90 minutes per lesson",
+  "mm": "⏱ တစ်ခု ၉၀ မိနစ်"
+ },
+ "Beginner-friendly — starts from zero, taught one-by-one at your pace": {
+  "en": "Beginner-friendly — starts from zero, taught one-by-one at your pace",
+  "mm": "အစပြုသူတွေနဲ့ အဆင်ပြေတယ် — သုညမှ စပြီး ကိုယ့်အရှိန်နဲ့ကိုယ် တစ်ယောက်ချင်း သင်ပေးပါတယ်"
+ },
+ "Learn by doing — guided practice in every lesson, built around your final project": {
+  "en": "Learn by doing — guided practice in every lesson, built around your final project",
+  "mm": "လက်တွေ့လုပ်ရင်း သင်ယူရမယ် — သင်ခန်းစာတိုင်းမှာ ကိုယ့် final project ကို အခြေခံပြီး လေ့ကျင့်ခန်း ပါပါတယ်"
+ },
+ "Direct feedback from me after every lesson": {
+  "en": "Direct feedback from me after every lesson",
+  "mm": "သင်ခန်းစာတိုင်းပြီးရင် ကျွန်တော်ကိုယ်တိုင် feedback ပေးပါတယ်"
+ },
+ "AI Idea": {
+  "en": "AI Idea",
+  "mm": "AI Idea"
+ },
+ "Find strong content ideas, hooks and angles for your niche — so you never stare at a blank screen wondering what to post.": {
+  "en": "Find strong content ideas, hooks and angles for your niche — so you never stare at a blank screen wondering what to post.",
+  "mm": "ကိုယ့် niche အတွက် content idea, hook နဲ့ angle တွေ ရှာနည်း — ဘာတင်ရမလဲ မသိဘဲ ဖြစ်နေတာမျိုး မရှိတော့ဘူး။"
+ },
+ "Content Creation": {
+  "en": "Content Creation",
+  "mm": "Content Creation"
+ },
+ "Plan and create content from idea to finished post: script, storyboard and a simple workflow you can repeat every day.": {
+  "en": "Plan and create content from idea to finished post: script, storyboard and a simple workflow you can repeat every day.",
+  "mm": "Idea ကနေ post အချောအထိ content ဖန်တီးနည်း — script, storyboard နဲ့ နေ့တိုင်း ပြန်သုံးလို့ရတဲ့ workflow။"
+ },
+ "Monetization Knowledge": {
+  "en": "Monetization Knowledge",
+  "mm": "Monetization Knowledge"
+ },
+ "How creators actually earn — YouTube, TikTok and Facebook monetization basics, requirements and realistic first steps.": {
+  "en": "How creators actually earn — YouTube, TikTok and Facebook monetization basics, requirements and realistic first steps.",
+  "mm": "Creator တွေ တကယ် ဘယ်လို ငွေရှာကြလဲ — YouTube, TikTok, Facebook monetization အခြေခံ၊ လိုအပ်ချက်တွေနဲ့ လက်တွေ့ကျတဲ့ ပထမခြေလှမ်းတွေ။"
+ },
+ "AI Video Basic": {
+  "en": "AI Video Basic",
+  "mm": "AI Video Basic"
+ },
+ "AI image prompts, image-to-video and camera movement — generate clean scenes and turn them into moving video.": {
+  "en": "AI image prompts, image-to-video and camera movement — generate clean scenes and turn them into moving video.",
+  "mm": "AI image prompt, image-to-video နဲ့ camera movement — သန့်ရှင်းတဲ့ scene တွေ ထုတ်ပြီး လှုပ်ရှားတဲ့ video ပြောင်းနည်း။"
+ },
+ "Character Consistency": {
+  "en": "Character Consistency",
+  "mm": "Character Consistency"
+ },
+ "Keep the SAME character face, hairstyle and outfit across every scene with a reference character sheet.": {
+  "en": "Keep the SAME character face, hairstyle and outfit across every scene with a reference character sheet.",
+  "mm": "Reference character sheet နဲ့ scene တိုင်းမှာ တူညီတဲ့ character မျက်နှာ၊ ဆံပင်ပုံစံနဲ့ အဝတ်အစားကို မပြောင်းအောင် ထိန်းနည်း။"
+ },
+ "Video Basic": {
+  "en": "Video Basic",
+  "mm": "Video Basic"
+ },
+ "Video fundamentals that make content watchable: framing, pacing, voiceover, captions and sound.": {
+  "en": "Video fundamentals that make content watchable: framing, pacing, voiceover, captions and sound.",
+  "mm": "Content ကို ကြည့်ကောင်းစေတဲ့ video အခြေခံတွေ — framing, pacing, voiceover, caption နဲ့ အသံ။"
+ },
+ "CapCut": {
+  "en": "CapCut",
+  "mm": "CapCut"
+ },
+ "CapCut Basic editing: timeline, cutting, text and captions, keyframes, colour and clean export.": {
+  "en": "CapCut Basic editing: timeline, cutting, text and captions, keyframes, colour and clean export.",
+  "mm": "CapCut Basic တည်းဖြတ်နည်း — timeline, ဖြတ်ညှပ်တာ, စာသားနဲ့ caption, keyframe, အရောင်နဲ့ export အချော။"
+ },
+ "Design Basic": {
+  "en": "Design Basic",
+  "mm": "Design Basic"
+ },
+ "Design basics for thumbnails and posters, then finish and publish your final project.": {
+  "en": "Design basics for thumbnails and posters, then finish and publish your final project.",
+  "mm": "Thumbnail နဲ့ poster အတွက် design အခြေခံတွေ၊ ပြီးရင် ကိုယ့် final project ကို အချောသတ် publish လုပ်မယ်။"
+ },
+ "AI By One Class — 80,000 Ks / month": {
+  "en": "AI By One Class — 80,000 Ks / month",
+  "mm": "AI By One Class — 80,000 Ks / month"
+ },
+ "Join AI By One Class — Message Me": {
+  "en": "Join AI By One Class — Message Me",
+  "mm": "AI By One Class တက်ရန် — ကျွန်တော့်ကို စာပို့ပါ"
+ },
+ "Do I need a computer for the AI By One Class?": {
+  "en": "Do I need a computer for the AI By One Class?",
+  "mm": "AI By One Class တက်ဖို့ ကွန်ပျူတာ လိုလား?"
+ },
+ "No — the class is phone-friendly. Lessons are done on a smartphone, from creating the AI images to the final CapCut export. If you have a phone and a Google account, you are ready.": {
+  "en": "No — the class is phone-friendly. Lessons are done on a smartphone, from creating the AI images to the final CapCut export. If you have a phone and a Google account, you are ready.",
+  "mm": "မလိုပါဘူး — ဖုန်းတစ်လုံးနဲ့ တက်လို့ရပါတယ်။ AI ပုံတွေ ဖန်တီးတာကနေ နောက်ဆုံး CapCut export အထိ smartphone နဲ့ပဲ လုပ်ပါတယ်။ ဖုန်းနဲ့ Google account ရှိရင် အဆင်သင့်ဖြစ်ပြီပေါ့။"
+ },
+ "How does the AI By One Class work?": {
+  "en": "How does the AI By One Class work?",
+  "mm": "AI By One Class ဘယ်လို သင်ပေးလဲ?"
+ },
+ "It is taught one-by-one over 1 month: 12 lessons, 90 minutes each. Every lesson mixes a short explanation, a live demo, guided practice on your own project and direct feedback, with small homework between lessons.": {
+  "en": "It is taught one-by-one over 1 month: 12 lessons, 90 minutes each. Every lesson mixes a short explanation, a live demo, guided practice on your own project and direct feedback, with small homework between lessons.",
+  "mm": "၁ လကြာ တစ်ယောက်ချင်း သင်ပေးပါတယ် — သင်ခန်းစာ ၁၂ ခု၊ တစ်ခု ၉၀ မိနစ်။ သင်ခန်းစာတိုင်းမှာ ရှင်းပြချက်၊ live demo၊ ကိုယ့် project ပေါ်မှာ လက်တွေ့လေ့ကျင့်တာနဲ့ feedback ပါပြီး ကြားမှာ homework အသေးလေးတွေ ရှိပါတယ်။"
+ },
+ "How do I join the AI By One Class?": {
+  "en": "How do I join the AI By One Class?",
+  "mm": "AI By One Class ကို ဘယ်လို ဝင်ရမလဲ?"
+ },
+ "Message me on Telegram (@AGTREMOTECRAFT202). The AI By One Class is 80,000 Ks for 1 month (12 lessons, 90 minutes each). After I confirm your place, you pay by KBZPay or WavePay, send the screenshot, and we arrange your lesson times.": {
+  "en": "Message me on Telegram (@AGTREMOTECRAFT202). The AI By One Class is 80,000 Ks for 1 month (12 lessons, 90 minutes each). After I confirm your place, you pay by KBZPay or WavePay, send the screenshot, and we arrange your lesson times.",
+  "mm": "Telegram (@AGTREMOTECRAFT202) မှာ ကျွန်တော့်ကို စာပို့ပါ။ AI By One Class က ၁ လအတွက် 80,000 Ks ပါ (သင်ခန်းစာ ၁၂ ခု၊ တစ်ခု ၉၀ မိနစ်)။ နေရာ အတည်ပြုပြီးရင် KBZPay ဒါမှမဟုတ် WavePay နဲ့ ငွေပေးချေပြီး screenshot ပို့ပေးပါ၊ ပြီးရင် သင်ခန်းစာ အချိန်တွေ စီစဉ်ကြမယ်။"
  },
  "FROM THE BLOG": {
   "en": "FROM THE BLOG",
@@ -933,30 +961,6 @@
  "Not at the moment — the channel is knowledge-sharing only. What I do offer is making the ad video for your own business or page.": {
   "en": "Not at the moment — the channel is knowledge-sharing only. What I do offer is making the ad video for your own business or page.",
   "mm": "အခုတော့ မလက်ခံသေးပါဘူး — channel က အသိပညာ မျှဝေဖို့အတွက်ပဲ ဖြစ်ပါတယ်။ ကျွန်တော် လုပ်ပေးတာကတော့ ကိုယ့်လုပ်ငန်း ဒါမှမဟုတ် ကိုယ့် page အတွက် ကြော်ငြာ ဗီဒီယို ရိုက်ကူးပေးတာပါ။"
- },
- "Do I need a computer for the AI Video Course?": {
-  "en": "Do I need a computer for the AI Video Course?",
-  "mm": "AI Video Course တက်ဖို့ ကွန်ပျူတာ လိုလား?"
- },
- "No — the whole course is phone-only. Every lesson is done on a smartphone, from creating the AI images to the final CapCut export. If you have a phone and a Google account, you are ready.": {
-  "en": "No — the whole course is phone-only. Every lesson is done on a smartphone, from creating the AI images to the final CapCut export. If you have a phone and a Google account, you are ready.",
-  "mm": "မလိုပါဘူး — သင်တန်းတစ်ခုလုံး ဖုန်းတစ်လုံးတည်းနဲ့ပဲ လုပ်တာပါ။ AI ပုံတွေ ဖန်တီးတာကနေ နောက်ဆုံး CapCut နဲ့ export လုပ်တဲ့အထိ သင်ခန်းစာတိုင်းကို smartphone နဲ့ပဲ လုပ်ပါတယ်။ ဖုန်းနဲ့ Google account ရှိရင် အဆင်သင့်ဖြစ်ပြီပေါ့။"
- },
- "How does the course work, and what if I fall behind?": {
-  "en": "How does the course work, and what if I fall behind?",
-  "mm": "သင်တန်း ဘယ်လို သင်ပေးလဲ၊ နောက်ကျကျန်ခဲ့ရင် ဘယ်လိုလုပ်ရမလဲ?"
- },
- "Lessons are recorded videos posted in a private Telegram group, one week of modules at a time over 4 weeks. Learn at your own pace — the videos stay in the group after the course ends, and I answer questions daily during the 4 weeks.": {
-  "en": "Lessons are recorded videos posted in a private Telegram group, one week of modules at a time over 4 weeks. Learn at your own pace — the videos stay in the group after the course ends, and I answer questions daily during the 4 weeks.",
-  "mm": "သင်ခန်းစာတွေက အသံသွင်း ဗီဒီယိုတွေဖြစ်ပြီး private Telegram group ထဲမှာ ၄ ပတ်အတွင်း တစ်ပတ်စာ module တွေ တစ်ပတ်ချင်း တင်ပေးသွားမှာပါ။ ကိုယ့်အချိန်နဲ့ကိုယ် စိတ်ကြိုက် လေ့လာလို့ရပါတယ် — သင်တန်းပြီးသွားရင်တောင် ဗီဒီယိုတွေ group ထဲမှာ ကျန်နေမှာပါ၊ ပြီးတော့ ၄ ပတ်အတွင်း မေးခွန်းတွေကို နေ့တိုင်း ကျွန်တော် ဖြေပေးပါတယ်။"
- },
- "How do I join Batch 1 of the course?": {
-  "en": "How do I join Batch 1 of the course?",
-  "mm": "သင်တန်းရဲ့ Batch 1 ကို ဘယ်လို ဝင်ရမလဲ?"
- },
- "Message me on Telegram (@AGTREMOTECRAFT202). Batch 1 is 45,000 Ks, limited to 20 students. After I confirm your seat, you pay by KBZPay or WavePay, send the screenshot, and I add you to the private course group.": {
-  "en": "Message me on Telegram (@AGTREMOTECRAFT202). Batch 1 is 45,000 Ks, limited to 20 students. After I confirm your seat, you pay by KBZPay or WavePay, send the screenshot, and I add you to the private course group.",
-  "mm": "Telegram (@AGTREMOTECRAFT202) မှာ ကျွန်တော့်ကို စာပို့ပါ။ Batch 1 က 45,000 Ks ဖြစ်ပြီး ကျောင်းသား 20 ယောက်သာ လက်ခံပါတယ်။ ကိုယ့်နေရာ အတည်ပြုပြီးရင် KBZPay ဒါမှမဟုတ် WavePay နဲ့ ငွေပေးချေပြီး screenshot ပို့ပေးပါ၊ ပြီးရင် private သင်တန်း group ထဲကို ကျွန်တော် ထည့်ပေးပါမယ်။"
  },
  "TESTIMONIALS": {
   "en": "TESTIMONIALS",
