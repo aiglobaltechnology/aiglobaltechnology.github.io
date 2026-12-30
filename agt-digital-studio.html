@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGT DIGITAL STUDIO — YouTube Monetization Service</title>
+<meta name="description" content="AGT DIGITAL STUDIO by Ai Global Technology Official — professional YouTube Monetization Service. Free Channel Check, eligibility review, AdSense guidance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a1f;--bg2:#0a1230;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.09);--border:rgba(255,255,255,.14);--text:#eef2ff;--muted:#aab6d8;--blue:#2f7bff;--cyan:#22d3ee;--purple:#8b5cf6;--grad:linear-gradient(135deg,#2f7bff,#8b5cf6)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(900px 500px at 15% -5%,rgba(47,123,255,.35),transparent 60%),radial-gradient(800px 500px at 90% 0%,rgba(139,92,246,.32),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text);line-height:1.65;min-height:100vh}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.2}
+a{color:var(--cyan);text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(5,10,31,.72);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.logo{font-family:Manrope;font-weight:800;letter-spacing:.06em;font-size:1.05rem}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;font-size:.68rem;color:var(--muted);letter-spacing:.14em;font-weight:600}
+nav.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem}
+nav.links a{color:var(--muted)}nav.links a:hover{color:#fff}
+.btn{display:inline-block;background:var(--grad);color:#fff;font-weight:700;padding:13px 26px;border-radius:999px;border:0;cursor:pointer;font-size:.98rem;box-shadow:0 8px 30px rgba(80,90,255,.45);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:var(--glass);border:1px solid var(--border);box-shadow:none}
+.hero{padding:84px 0 64px;text-align:center}
+.badge{display:inline-block;padding:7px 16px;border-radius:999px;background:var(--glass);border:1px solid var(--border);font-size:.82rem;letter-spacing:.12em;color:var(--cyan);font-weight:700}
+.hero h1{font-size:clamp(2.1rem,5.5vw,3.6rem);font-weight:800;margin:22px auto 16px;max-width:820px}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 30px;font-size:1.08rem}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section{padding:56px 0}
+.sec-head{text-align:center;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800}
+.sec-head p{color:var(--muted);max-width:640px;margin:10px auto 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--glass);border:1px solid var(--border);border-radius:20px;padding:28px;backdrop-filter:blur(14px)}
+.card h3{margin-bottom:10px;font-size:1.12rem}
+.card p,.card li{color:var(--muted);font-size:.96rem}
+.card ul{padding-left:18px}
+.icon{width:48px;height:48px;border-radius:14px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:16px}
+.price{font-family:Manrope;font-size:2rem;font-weight:800;color:#fff}
+.price small{font-size:.9rem;color:var(--muted);font-weight:600}
+.card.featured{border-color:rgba(139,92,246,.65);background:linear-gradient(160deg,rgba(47,123,255,.16),rgba(139,92,246,.16))}
+.tag{display:inline-block;background:var(--grad);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.1em;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.steps{counter-reset:step}
+.step{position:relative;padding-left:8px}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--grad);font-weight:800;font-family:Manrope;margin-bottom:16px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){form .row{grid-template-columns:1fr}}
+label{display:block;font-size:.88rem;font-weight:600;margin:14px 0 6px;color:var(--text)}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,.05);color:#fff;font-family:inherit;font-size:.97rem}
+select option{color:#111}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+.note{font-size:.86rem;color:var(--muted);margin-top:14px}
+.policy{border-left:3px solid var(--purple)}
+details{background:var(--glass);border:1px solid var(--border);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-family:Manrope}
+details p{color:var(--muted);margin-top:10px;font-size:.96rem}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tab{padding:10px 20px;border-radius:999px;border:1px solid var(--border);background:var(--glass);color:var(--muted);cursor:pointer;font-weight:700;font-family:inherit}
+.tab.active{background:var(--grad);color:#fff;border-color:transparent}
+.view{display:none}.view.active{display:block}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:11px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--cyan);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.status{padding:3px 11px;border-radius:999px;font-size:.78rem;font-weight:700;background:rgba(34,211,238,.15);color:var(--cyan);white-space:nowrap}
+.demo-banner{background:rgba(245,158,11,.13);border:1px solid rgba(245,158,11,.45);color:#fcd34d;border-radius:14px;padding:14px 18px;font-size:.92rem;margin-bottom:20px}
+.small-btn{padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:var(--glass2);color:#fff;cursor:pointer;font-size:.84rem;font-weight:600}
+footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted);font-size:.92rem}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:#101b45;border:1px solid var(--border);color:#fff;padding:14px 24px;border-radius:14px;transition:transform .3s;z-index:99;box-shadow:0 12px 40px rgba(0,0,0,.5);max-width:92vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo">AGT <span>DIGITAL STUDIO</span><small>BY AI GLOBAL TECHNOLOGY OFFICIAL</small></div>
+<nav class="links">
+<a href="#service">Service</a><a href="#pricing">Pricing</a><a href="#how">How It Works</a><a href="#check">Free Channel Check</a><a href="#faq">FAQ</a><a href="#dashboard">Dashboard</a>
+</nav>
+<a class="btn" href="#check">Free Channel Check</a>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<span class="badge">✦ YOUTUBE MONETIZATION SERVICE</span>
+<h1>Turn Your Channel Into a <em>Monetized Channel</em> — Professionally.</h1>
+<p>AGT DIGITAL STUDIO helps creators prepare, review and apply for the YouTube Partner Program with a clear, honest process. Start with a free channel check — no passwords, ever.</p>
+<div class="cta"><a class="btn" href="#check">Get My Free Channel Check</a><a class="btn ghost" href="#how">How It Works</a></div>
+</section>
+
+<section id="service">
+<div class="sec-head"><h2>YouTube Monetization Service</h2><p>One focused service, done properly: eligibility review, channel preparation guidance, AdSense setup guidance and application support.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🔍</div><h3>Channel Review</h3><p>We review your channel against YouTube Partner Program requirements and flag risks such as reused or repetitive content before you apply.</p></div>
+<div class="card"><div class="icon">✅</div><h3>Eligibility Requirements</h3><p>Full monetization requires <strong style="color:#fff">1,000 subscribers</strong> and <strong style="color:#fff">4,000 public watch hours</strong> in the last 365 days (or 10M Shorts views in 90 days), plus policy-compliant original content.</p></div>
+<div class="card"><div class="icon">💳</div><h3>AdSense Guidance</h3><p>Step-by-step guidance to create or correctly link your AdSense account — one person, one AdSense account, correct details from the start.</p></div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="sec-head"><h2>Service Packages</h2><p>Clear pricing, paid on approval. No hidden fees.</p></div>
+<div class="grid" style="max-width:820px;margin:0 auto">
+<div class="card"><h3>New Account</h3><div class="price">200,000 <small>MMK</small></div><ul><li>Channel eligibility review</li><li>New AdSense setup guidance</li><li>Application support until decision</li></ul></div>
+<div class="card featured"><span class="tag">RECOMMENDED</span><h3>Old Account</h3><div class="price">350,000 <small>MMK</small></div><ul><li>Everything in New Account</li><li>Existing AdSense re-linking guidance</li><li>Priority review handling</li></ul></div>
+</div>
+<p class="note" style="text-align:center">Payment is due on approval. If YouTube rejects the application, our refund policy applies as explained before you start.</p>
+</section>
+
+<section id="why">
+<div class="sec-head"><h2>Why Choose AGT</h2></div>
+<div class="grid">
+<div class="card"><div class="icon">🛡️</div><h3>Honest Process</h3><p>No guaranteed approval promises. We tell you clearly if your channel is ready — or what to fix first.</p></div>
+<div class="card"><div class="icon">🔐</div><h3>Your Account Stays Yours</h3><p>We never ask for your YouTube or Google password, and we never change your videos without your explicit permission.</p></div>
+<div class="card"><div class="icon">🧭</div><h3>Guided End to End</h3><p>From free check to AdSense linking and application, you always know the next step and your request status.</p></div>
+</div>
+</section>
+
+<section id="how">
+<div class="sec-head"><h2>How It Works</h2></div>
+<div class="grid steps">
+<div class="card step"><h3>Free Channel Check</h3><p>Submit your channel details below. We check subscribers, watch hours and AdSense status.</p></div>
+<div class="card step"><h3>Review &amp; Preparation</h3><p>We review content policy risks and guide you on anything to fix before applying.</p></div>
+<div class="card step"><h3>AdSense &amp; Application</h3><p>We guide AdSense setup/linking and submit the Partner Program application correctly.</p></div>
+<div class="card step"><h3>YouTube Decision</h3><p>YouTube reviews and makes the final decision. We update you at every status change.</p></div>
+</div>
+</section>
+
+<section id="check">
+<div class="sec-head"><h2>Free Channel Check</h2><p>Tell us about your channel. We reply via Facebook Messenger with your eligibility result.</p></div>
+<div class="card" style="max-width:760px;margin:0 auto">
+<form id="checkForm">
+<div class="row">
+<div><label for="fName">Full name *</label><input id="fName" required autocomplete="name"></div>
+<div><label for="fEmail">Email *</label><input id="fEmail" type="email" required autocomplete="email"></div>
+</div>
+<label for="fUrl">YouTube channel URL *</label><input id="fUrl" type="url" placeholder="https://www.youtube.com/@yourchannel" required>
+<div class="row">
+<div><label for="fSubs">Subscribers *</label><input id="fSubs" type="number" min="0" required></div>
+<div><label for="fHours">Public watch hours (365 days) *</label><input id="fHours" type="number" min="0" required></div>
+</div>
+<label for="fAds">AdSense status *</label>
+<select id="fAds" required>
+<option value="">Select…</option>
+<option>No AdSense account yet</option>
+<option>Have AdSense, not linked</option>
+<option>AdSense already linked</option>
+<option>AdSense disapproved / problem</option>
+<option>Not sure</option>
+</select>
+<label for="fMsg">Additional message</label><textarea id="fMsg" rows="4" placeholder="Anything we should know about your channel?"></textarea>
+<p class="note">🔐 Never enter your YouTube/Google password here — we will never ask for it.</p>
+<button class="btn" type="submit" style="width:100%;margin-top:18px">Submit Free Channel Check</button>
+<p class="note">Submitting saves your request on this device and opens our Facebook Messenger so you can send us your details directly.</p>
+</form>
+</div>
+</section>
+
+<section id="policies">
+<div class="sec-head"><h2>Important Service Policies</h2><p>Please read before you start — clear scope, no surprises.</p></div>
+<div class="grid">
+<div class="card policy"><h3>No Guaranteed Approval</h3><p>Monetization approval is never guaranteed. <strong style="color:#fff">YouTube makes the final approval decision</strong> on every application.</p></div>
+<div class="card policy"><h3>Never Share Passwords</h3><p>We never request your YouTube or Google account password. Anyone asking for it is not us.</p></div>
+<div class="card policy"><h3>Your Videos, Your Permission</h3><p>We do not modify, delete or change your videos without your explicit permission first.</p></div>
+<div class="card policy"><h3>Service Scope</h3><p>We provide review, preparation guidance, AdSense guidance and application support. Growing subscribers/watch hours and creating content remain the creator's work.</p></div>
+</div>
+</section>
+
+<section id="faq">
+<div class="sec-head"><h2>FAQ</h2></div>
+<div style="max-width:820px;margin:0 auto">
+<details><summary>What do I need to apply for monetization?</summary><p>1,000 subscribers and 4,000 public watch hours in the last 365 days (or 10M Shorts views in 90 days), original policy-compliant content, and an AdSense account to link.</p></details>
+<details><summary>Can you guarantee approval?</summary><p>No — and be careful with anyone who does. YouTube makes the final decision. We make sure your channel and application are properly prepared.</p></details>
+<details><summary>Do you need my password?</summary><p>Never. We guide you through each step on your own account. Do not share your Google password with anyone.</p></details>
+<details><summary>When do I pay?</summary><p>On approval: 200,000 MMK for a new account setup, 350,000 MMK for an old/existing account. Terms are explained before you start.</p></details>
+<details><summary>My channel was rejected before. Can you help?</summary><p>Often, yes. Send a free channel check with your rejection details and we will review what needs fixing before reapplying.</p></details>
+</div>
+</section>
+
+<section id="dashboard">
+<div class="sec-head"><h2>Client &amp; Admin Dashboard</h2><p>Track requests submitted from this device.</p></div>
+<div class="demo-banner">⚠️ <strong>Local demo:</strong> this static website has no secure backend yet, so accounts and dashboards below run only in your browser (localStorage) for preview. Real client login, secure sessions and shared admin access require a backend service — planned for the next phase. Do not enter passwords here.</div>
+<div class="tabs">
+<button class="tab active" data-view="clientView">Client Dashboard</button>
+<button class="tab" data-view="adminView">Admin Dashboard</button>
+<button class="tab" data-view="authView">Register / Login (Demo)</button>
+</div>
+
+<div class="view active" id="clientView"><div class="card">
+<h3>My Requests</h3>
+<p class="note" id="clientEmpty">No requests yet on this device. Submit a Free Channel Check above and it will appear here with its status.</p>
+<div style="overflow-x:auto"><table id="clientTable" style="display:none"><thead><tr><th>Date</th><th>Channel</th><th>Subs</th><th>Hours</th><th>AdSense</th><th>Status</th><th>AGT Update</th></tr></thead><tbody></tbody></table></div>
+</div></div>
+
+<div class="view" id="adminView"><div class="card">
+<h3>Submitted Channels (this device)</h3>
+<p class="note" id="adminEmpty">No submissions yet.</p>
+<div style="overflow-x:auto"><table id="adminTable" style="display:none"><thead><tr><th>Client</th><th>Channel</th><th>Subs / Hours</th><th>Status</th><th>Update for client</th><th></th></tr></thead><tbody></tbody></table></div>
+</div></div>
+
+<div class="view" id="authView"><div class="card" style="max-width:520px">
+<h3>Demo Account</h3>
+<p class="note">Preview only — stored locally in your browser, not a secure account. A real backend is required for secure registration, login and sessions.</p>
+<label for="aName">Name</label><input id="aName" autocomplete="name">
+<label for="aEmail">Email</label><input id="aEmail" type="email" autocomplete="email">
+<button class="btn" id="authBtn" style="margin-top:18px">Save Demo Profile</button>
+<p class="note" id="authState"></p>
+</div></div>
+</section>
+
+<section id="contact" style="text-align:center">
+<div class="card" style="max-width:760px;margin:0 auto">
+<h2 style="margin-bottom:12px">Talk to AGT DIGITAL STUDIO</h2>
+<p style="color:var(--muted);margin-bottom:24px">Questions about your channel? Message us on Facebook — enquiries are handled on our Facebook Page.</p>
+<a class="btn" href="https://m.me/aiglobal.tec" target="_blank" rel="noopener">Message Us on Facebook</a>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<strong style="color:#fff">AGT DIGITAL STUDIO</strong> · By Ai Global Technology Official<br>
+YouTube Monetization Service · Approval is decided by YouTube — never guaranteed.
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const KEY='agt_requests_v1', PROFILE='agt_profile_v1';
+const $=s=>document.querySelector(s);
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+function save(r){localStorage.setItem(KEY,JSON.stringify(r))}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),4200)}
+function render(){
+  const reqs=load();
+  const ct=$('#clientTable'),at=$('#adminTable');
+  $('#clientEmpty').style.display=reqs.length?'none':'block';
+  $('#adminEmpty').style.display=reqs.length?'none':'block';
+  ct.style.display=reqs.length?'table':'none';
+  at.style.display=reqs.length?'table':'none';
+  ct.querySelector('tbody').innerHTML=reqs.map(r=>`<tr><td>${esc(r.date)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></td><td>${esc(r.subs)}</td><td>${esc(r.hours)}</td><td>${esc(r.adsense)}</td><td><span class="status">${esc(r.status)}</span></td><td>${esc(r.update||'—')}</td></tr>`).join('');
+  at.querySelector('tbody').innerHTML=reqs.map((r,i)=>`<tr><td>${esc(r.name)}<br><small style="color:var(--muted)">${esc(r.email)}</small></td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a><br><small style="color:var(--muted)">${esc(r.message||'')}</small></td><td>${esc(r.subs)} / ${esc(r.hours)}</td><td><select data-i="${i}" class="stSel">${['Received','Under Review','Preparing','Applied','Approved','Rejected','Needs Fixes'].map(s=>`<option ${s===r.status?'selected':''}>${s}</option>`).join('')}</select></td><td><input data-i="${i}" class="upIn" value="${esc(r.update||'')}" placeholder="Update for client"></td><td><button class="small-btn saveBtn" data-i="${i}">Save</button></td></tr>`).join('');
+  document.querySelectorAll('.saveBtn').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.i,reqs2=load();
+    reqs2[i].status=document.querySelector(`.stSel[data-i="${i}"]`).value;
+    reqs2[i].update=document.querySelector(`.upIn[data-i="${i}"]`).value;
+    save(reqs2);render();toast('Request updated ✔');
+  });
+}
+$('#checkForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const r={date:new Date().toLocaleDateString(),name:$('#fName').value.trim(),email:$('#fEmail').value.trim(),url:$('#fUrl').value.trim(),subs:$('#fSubs').value,hours:$('#fHours').value,adsense:$('#fAds').value,message:$('#fMsg').value.trim(),status:'Received',update:'We received your free channel check.'};
+  const reqs=load();reqs.unshift(r);save(reqs);render();
+  toast('Request saved ✔ Opening Facebook Messenger — please send us your channel details there.');
+  setTimeout(()=>window.open('https://m.me/aiglobal.tec','_blank'),900);
+  e.target.reset();
+});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');document.getElementById(t.dataset.view).classList.add('active');
+});
+function renderProfile(){
+  try{const p=JSON.parse(localStorage.getItem(PROFILE));if(p){$('#aName').value=p.name;$('#aEmail').value=p.email;$('#authState').textContent='Demo profile saved on this device: '+p.name+' ('+p.email+')'}}catch(e){}
+}
+$('#authBtn').onclick=()=>{
+  const name=$('#aName').value.trim(),email=$('#aEmail').value.trim();
+  if(!name||!email){toast('Please enter name and email');return}
+  localStorage.setItem(PROFILE,JSON.stringify({name,email}));renderProfile();toast('Demo profile saved ✔');
+};
+render();renderProfile();
+</script>
+</body>
+</html>
