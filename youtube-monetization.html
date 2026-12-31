@@ -303,6 +303,24 @@ body{font-size:18px}
 .chip{background:#fff!important;border:1.5px solid #e5e5e5!important;color:#0f0f0f!important}
 .fade{opacity:1!important;transform:none!important}
 </style>
+<style id="responsive-theme-20261231">
+/* Responsive mobile + desktop, theme toggle light/dark */
+.wrap,.container,main{max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;padding-left:20px!important;padding-right:20px!important}
+img,video,table{max-width:100%!important}
+.topic-grid{grid-template-columns:repeat(4,1fr)!important}
+@media(max-width:900px){.topic-grid{grid-template-columns:repeat(2,1fr)!important}h1{font-size:34px!important}}
+@media(max-width:560px){.topic-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}.wrap,.container,main{padding-left:14px!important;padding-right:14px!important}h1{font-size:30px!important}section[id^="topic-"]{padding:20px 14px 6px!important}.topic-card{padding:13px 11px!important}.topic-card b{font-size:16px!important}}
+@media(min-width:901px){body{font-size:18px!important}section[id^="topic-"]{padding:32px 34px 14px!important}}
+#theme-toggle{position:fixed;right:16px;bottom:16px;z-index:9999;background:#ff0000;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:16px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+html[data-theme="dark"] body{background:#0f0f0f!important;color:#f1f1f1!important}
+html[data-theme="dark"] section[id^="topic-"],html[data-theme="dark"] .topic-card,html[data-theme="dark"] .card,html[data-theme="dark"] .detail,html[data-theme="dark"] .pricecard{background:#1a1a1a!important;color:#f1f1f1!important;border-color:#333!important}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] p,html[data-theme="dark"] li,html[data-theme="dark"] td,html[data-theme="dark"] th,html[data-theme="dark"] .topic-card b{color:#f1f1f1!important}
+html[data-theme="dark"] .topic-card small,html[data-theme="dark"] .topic-sub{color:#ccc!important}
+html[data-theme="dark"] header,html[data-theme="dark"] .hero{background:#0f0f0f!important;color:#fff!important}
+html[data-theme="dark"] a{color:#ff6b6b!important}
+html[data-theme="dark"] .topic-card{color:#f1f1f1!important}
+</style>
+<script>(function(){try{var t=localStorage.getItem('agt-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
 <body>
 <header>
@@ -597,5 +615,7 @@ input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
 })();
 </script>
 
+<button id="theme-toggle" type="button" aria-label="Theme color change">🌙 Dark</button>
+<script>(function(){var b=document.getElementById('theme-toggle');function label(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☀️ Light':'🌙 Dark';}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var t=d?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('agt-theme',t);}catch(e){}label();});})();</script>
 </body>
 </html>
