@@ -319,6 +319,83 @@ html[data-theme="dark"] .topic-card small,html[data-theme="dark"] .topic-sub{col
 html[data-theme="dark"] header,html[data-theme="dark"] .hero{background:#0f0f0f!important;color:#fff!important}
 html[data-theme="dark"] a{color:#ff6b6b!important}
 html[data-theme="dark"] .topic-card{color:#f1f1f1!important}
+/* dark-contrast-fix-20261231 — every dark-theme text white/light.
+   Light-theme rules above use high-specificity !important selectors
+   (e.g. .hero .lede, .hero h1 .gold, .logo) that beat the plain
+   html[data-theme="dark"] h1/p rules, leaving black text on black.
+   The rules below out-specify them and darken every light surface. */
+html[data-theme="dark"]{--bg:#0f0f0f!important;--bg2:#0f0f0f!important;--card:#1a1a1a!important;--card2:#1a1a1a!important;--line:#3a3a3a!important;--line2:#3a3a3a!important;--txt:#ffffff!important;--mut:#e8e8e8!important;--gold:#ff8a8a!important;--gold2:#ffb3b3!important;--goldsoft:rgba(255,0,0,.16)!important;--cyan:#ffb3b3!important;--gradgold:linear-gradient(92deg,#b30000,#ff0000)!important;--grad:linear-gradient(92deg,#b30000,#ff0000)!important;color-scheme:dark}
+html[data-theme="dark"] body{background:#0f0f0f!important;color:#ffffff!important}
+html[data-theme="dark"] body *{color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important}
+/* Header + hero (the reported black-on-black text) */
+html[data-theme="dark"] header{background:#0f0f0f!important;border-bottom-color:#333333!important;box-shadow:none!important}
+html[data-theme="dark"] header .logo{color:#ffffff!important}
+html[data-theme="dark"] header .logo em{color:#ff8a8a!important;-webkit-text-fill-color:#ff8a8a!important;background:none!important}
+html[data-theme="dark"] header .logo .dot{background:#cc0000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .hero{background:#161616!important;color:#ffffff!important;border-color:#333333!important;box-shadow:none!important}
+html[data-theme="dark"] .hero h1,html[data-theme="dark"] .hero h1 *{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;background:none!important;text-shadow:none!important}
+html[data-theme="dark"] .hero h1 .gold{color:#ff8a8a!important;-webkit-text-fill-color:#ff8a8a!important}
+html[data-theme="dark"] .hero .lede,html[data-theme="dark"] .lede,html[data-theme="dark"] .sub{color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important}
+html[data-theme="dark"] .hero .kicker,html[data-theme="dark"] .kicker{background:#2a0d0d!important;border-color:#8a2b2b!important;color:#ffc9c9!important;-webkit-text-fill-color:#ffc9c9!important}
+html[data-theme="dark"] .hero .chip,html[data-theme="dark"] .chip{background:#262626!important;border-color:#444444!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .hero .chip b,html[data-theme="dark"] .chip b{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] .goldrule{background:#ff0000!important}
+/* Topic index + sections + cards */
+html[data-theme="dark"] .topic-index h2,html[data-theme="dark"] .topic-index .topic-sub{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] section[id^="topic-"]{background:#161616!important;color:#ffffff!important;border-color:#333333!important;box-shadow:none!important}
+html[data-theme="dark"] section[id^="topic-"] .eyebrow,html[data-theme="dark"] .eyebrow{background:#2a0d0d!important;color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] .topic-card{background:#1f1f1f!important;color:#ffffff!important;border-color:#3a3a3a!important;box-shadow:none!important}
+html[data-theme="dark"] .topic-card b{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .topic-card small{color:#e0e0e0!important;-webkit-text-fill-color:#e0e0e0!important}
+html[data-theme="dark"] .topic-ico{background:#cc0000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .card,html[data-theme="dark"] .opt,html[data-theme="dark"] .detail,html[data-theme="dark"] .terms,html[data-theme="dark"] .avoid,html[data-theme="dark"] .app-table{background:#1f1f1f!important;color:#ffffff!important;border-color:#3a3a3a!important;box-shadow:none!important}
+html[data-theme="dark"] section[id^="topic-"] .card{background:#1f1f1f!important;border-color:#3a3a3a!important}
+html[data-theme="dark"] .opt.rec{background:#2a1212!important;border-color:#ff4d4d!important}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] p,html[data-theme="dark"] li,html[data-theme="dark"] td,html[data-theme="dark"] th,html[data-theme="dark"] b,html[data-theme="dark"] span,html[data-theme="dark"] small{color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card li,html[data-theme="dark"] .detail p,html[data-theme="dark"] ul.ticks li,html[data-theme="dark"] ul.avoid li,html[data-theme="dark"] ol.steps li,html[data-theme="dark"] ol.terms li{color:#f5f5f5!important;-webkit-text-fill-color:#f5f5f5!important}
+html[data-theme="dark"] a{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] .topic-card,html[data-theme="dark"] .search-results a{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+/* Prices, chips, buttons, badges */
+html[data-theme="dark"] .price{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] .price small{color:#e8e8e8!important;-webkit-text-fill-color:#e8e8e8!important}
+html[data-theme="dark"] .detail .pricecard{background:#2a0d0d!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;border-color:#8a2b2b!important}
+html[data-theme="dark"] .detail .pricecard small{color:#e8e8e8!important;-webkit-text-fill-color:#e8e8e8!important}
+html[data-theme="dark"] .pkgchips span{background:#262626!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;border-color:#444444!important}
+html[data-theme="dark"] .pkgchips span.on{background:#cc0000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;border-color:#cc0000!important}
+html[data-theme="dark"] .btn.primary,html[data-theme="dark"] .bookbtn,html[data-theme="dark"] .bigcta,html[data-theme="dark"] .badge{background:#cc0000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .btn.ghost{background:#1f1f1f!important;color:#ffc9c9!important;-webkit-text-fill-color:#ffc9c9!important;border-color:#8a2b2b!important}
+html[data-theme="dark"] #theme-toggle{background:#cc0000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+/* Lists, table, pills, warnings, policy */
+html[data-theme="dark"] ul.ticks li::before{background:#2a0d0d!important;color:#ffb3b3!important}
+html[data-theme="dark"] ul.ticks li .num,html[data-theme="dark"] .app-table .num{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] ol.steps li::before{background:#cc0000!important;color:#ffffff!important}
+html[data-theme="dark"] ol.terms li::marker{color:#ffb3b3!important}
+html[data-theme="dark"] .app-table th{color:#e8e8e8!important;-webkit-text-fill-color:#e8e8e8!important;border-bottom-color:#444444!important}
+html[data-theme="dark"] .app-table td{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;border-bottom-color:#333333!important}
+html[data-theme="dark"] .app-table .date{color:#d9d9d9!important;-webkit-text-fill-color:#d9d9d9!important}
+html[data-theme="dark"] .pill.ok{background:#12351f!important;color:#b7f0c5!important;-webkit-text-fill-color:#b7f0c5!important;border-color:#2e7d4f!important}
+html[data-theme="dark"] .pill.rev{background:#332a00!important;color:#ffe58a!important;-webkit-text-fill-color:#ffe58a!important;border-color:#8a6d00!important}
+html[data-theme="dark"] .pill.app{background:#102a43!important;color:#bcdcff!important;-webkit-text-fill-color:#bcdcff!important;border-color:#2f5f8f!important}
+html[data-theme="dark"] .pill.fin{background:#2b1745!important;color:#e3ccff!important;-webkit-text-fill-color:#e3ccff!important;border-color:#6a3fb5!important}
+html[data-theme="dark"] .warn{background:#2a2100!important;border-color:#8a6d00!important;color:#ffffff!important}
+html[data-theme="dark"] .warn b{color:#ffe58a!important;-webkit-text-fill-color:#ffe58a!important}
+html[data-theme="dark"] .warn p{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .policy-red h2{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] .policy-red .card{background:#2a1212!important;border-color:#8a2b2b!important}
+html[data-theme="dark"] .policy-red .card p,html[data-theme="dark"] .policy-red .card li{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .policy-red .card b{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+/* Search, footer, inline-styled text */
+html[data-theme="dark"] .sitesearch input{background:#1f1f1f!important;border-color:#444444!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] .sitesearch input:focus{border-color:#ff4d4d!important;outline-color:#8a2b2b!important}
+html[data-theme="dark"] .sitesearch input::placeholder{color:#d0d0d0!important;-webkit-text-fill-color:#d0d0d0!important;opacity:1!important}
+html[data-theme="dark"] .search-results{background:#1f1f1f!important;border-color:#3a3a3a!important}
+html[data-theme="dark"] .search-results a small{color:#d9d9d9!important;-webkit-text-fill-color:#d9d9d9!important}
+html[data-theme="dark"] .foot{color:#e8e8e8!important;-webkit-text-fill-color:#e8e8e8!important}
+html[data-theme="dark"] .foot a{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] [style*="color:var(--gold2)"]{color:#ffb3b3!important;-webkit-text-fill-color:#ffb3b3!important}
+html[data-theme="dark"] [style*="color:var(--mut)"]{color:#e8e8e8!important;-webkit-text-fill-color:#e8e8e8!important}
+html[data-theme="dark"] ol.steps li b span{background:#b30000!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+html[data-theme="dark"] #agtProtectToast{background:#1f1f1f!important;border-color:#ff4d4d!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
 </style>
 <script>(function(){try{var t=localStorage.getItem('agt-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
