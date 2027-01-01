@@ -438,7 +438,30 @@ html[data-theme="dark"] .hero::after{background:linear-gradient(90deg,transparen
 html[data-theme="dark"] section[id^="topic-"]{box-shadow:0 22px 60px rgba(0,0,0,.38),0 0 30px rgba(255,0,0,.06)!important}
 html[data-theme="dark"] .topic-card:hover,html[data-theme="dark"] .card:hover,html[data-theme="dark"] .opt:hover{box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 32px rgba(255,0,0,.22)!important}
 @media(prefers-reduced-motion:reduce){.hero::after,.hero-visual img{animation:none!important}}
+/* Demo-show text motion — slow, gentle, readable */
+@keyframes agtFadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero .kicker{animation:agtFadeUp .9s ease both}
+.hero h1{animation:agtFadeUp 1s .15s ease both}
+.hero .lede{animation:agtFadeUp 1s .35s ease both}
+.hero .chips{animation:agtFadeUp 1s .55s ease both}
+.hero h1 .gold{background:linear-gradient(92deg,#ff0000,#ff5c8a,#ffb300,#ff0000)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:agtTextShine 7s ease-in-out infinite alternate}
+@keyframes agtTextShine{from{background-position:0% 50%}to{background-position:100% 50%}}
+html[data-theme="dark"] .hero h1 .gold{background:linear-gradient(92deg,#ff4d4d,#ff8ab0,#ffd166,#ff4d4d)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+.topic-card{animation:agtFadeUp .8s ease both}
+.topic-card:nth-child(2){animation-delay:.07s}.topic-card:nth-child(3){animation-delay:.14s}.topic-card:nth-child(4){animation-delay:.21s}
+.topic-card:nth-child(5){animation-delay:.28s}.topic-card:nth-child(6){animation-delay:.35s}.topic-card:nth-child(7){animation-delay:.42s}.topic-card:nth-child(8){animation-delay:.49s}
+.topic-ico{display:inline-flex;animation:agtIconFloat 4.5s ease-in-out infinite alternate}
+.topic-card:nth-child(even) .topic-ico{animation-delay:1.2s}
+@keyframes agtIconFloat{from{transform:translateY(0) scale(1)}to{transform:translateY(-4px) scale(1.05)}}
+.eyebrow{animation:agtGlowPulse 4s ease-in-out infinite alternate}
+@keyframes agtGlowPulse{from{box-shadow:0 0 10px rgba(255,0,0,.12)}to{box-shadow:0 0 26px rgba(255,0,0,.30)}}
+.price{animation:agtPriceGlow 4.5s ease-in-out infinite alternate}
+@keyframes agtPriceGlow{from{text-shadow:0 0 0 rgba(255,0,0,0)}to{text-shadow:0 0 22px rgba(255,0,0,.35)}}
+html.js-anim section[id^="topic-"],html.js-anim .topic-index{opacity:0;transform:translateY(22px);transition:opacity .85s ease,transform .85s ease}
+html.js-anim section[id^="topic-"].inview,html.js-anim .topic-index.inview{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.hero .kicker,.hero h1,.hero .lede,.hero .chips,.hero h1 .gold,.topic-card,.topic-ico,.eyebrow,.price{animation:none!important}html.js-anim section[id^="topic-"],html.js-anim .topic-index{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
+<script>(function(){function init(){try{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('js-anim');var els=document.querySelectorAll('section[id^="topic-"],.topic-index');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('inview')});return;}var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e)});}catch(e){document.documentElement.classList.remove('js-anim');}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}})();</script>
 <script>(function(){try{var t=localStorage.getItem('agt-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
 <body>
